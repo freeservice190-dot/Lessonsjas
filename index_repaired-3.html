@@ -1,0 +1,11272 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASB JavaScript Academy - বাংলা</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Hind Siliguri',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f5;
+color:#222;
+overflow-x:hidden;
+}
+
+:root{
+
+--white:#ffffff;
+--shadow:0 20px 50px rgba(0,0,0,.08);
+--radius:30px;
+--blue:#007aff;
+--green:#34c759;
+--orange:#ff9500;
+--red:#ff3b30;
+--text:#222;
+--gray:#666;
+--border:#ececec;
+
+}
+
+header{
+
+width:100%;
+padding:30px;
+position:sticky;
+top:0;
+z-index:999;
+backdrop-filter:blur(25px);
+background:rgba(255,255,255,.85);
+
+}
+
+.logo{
+
+font-size:35px;
+font-weight:700;
+color:var(--blue);
+
+}
+
+.sub{
+
+margin-top:10px;
+color:var(--gray);
+font-size:18px;
+
+}
+
+.container{
+
+width:95%;
+max-width:1400px;
+margin:auto;
+
+}
+
+.hero{
+
+margin-top:40px;
+background:white;
+padding:40px;
+border-radius:40px;
+box-shadow:var(--shadow);
+
+}
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+.hero p{
+
+margin-top:20px;
+font-size:22px;
+line-height:1.8;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+
+}
+
+.card{
+
+background:white;
+padding:30px;
+border-radius:30px;
+box-shadow:var(--shadow);
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card h2{
+
+margin-bottom:15px;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+}
+
+.chapter{
+
+margin-top:40px;
+padding:35px;
+background:white;
+border-radius:35px;
+box-shadow:var(--shadow);
+
+}
+
+.chapter h2{
+
+font-size:32px;
+margin-bottom:25px;
+
+}
+
+.note{
+
+margin-top:20px;
+padding:20px;
+background:#eef6ff;
+border-left:8px solid var(--blue);
+border-radius:20px;
+
+}
+
+.code{
+
+margin-top:20px;
+background:#111;
+color:#00ff99;
+padding:20px;
+border-radius:20px;
+overflow:auto;
+
+}
+
+button{
+
+padding:14px 25px;
+border:none;
+background:var(--blue);
+color:white;
+font-size:18px;
+border-radius:18px;
+cursor:pointer;
+margin-top:20px;
+
+}
+
+textarea{
+
+width:100%;
+height:220px;
+margin-top:20px;
+padding:20px;
+border-radius:20px;
+border:2px solid #ddd;
+font-size:17px;
+resize:vertical;
+
+}
+
+iframe{
+
+width:100%;
+height:220px;
+margin-top:20px;
+border:none;
+background:white;
+border-radius:20px;
+
+}
+
+.quiz{
+
+margin-top:30px;
+padding:25px;
+background:#fafafa;
+border-radius:25px;
+
+}
+
+.option{
+
+padding:15px;
+margin-top:15px;
+background:white;
+border-radius:18px;
+cursor:pointer;
+box-shadow:var(--shadow);
+
+}
+
+footer{
+
+margin-top:60px;
+padding:40px;
+text-align:center;
+color:#666;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<div class="logo">
+ASB JavaScript Academy
+</div>
+
+<div class="sub">
+বাংলায় JavaScript A-Z শেখার সবচেয়ে সহজ ও সুন্দর প্ল্যাটফর্ম
+</div>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<section class="hero">
+
+<h1>
+
+স্বাগতম 🎉
+
+</h1>
+
+<p>
+
+এই ওয়েব অ্যাপে তুমি JavaScript একদম শুরু থেকে অ্যাডভান্স পর্যন্ত বাংলায় শিখবে।
+প্রতিটি বিষয় বাস্তব উদাহরণ, মজার ব্যাখ্যা, প্র্যাকটিস ও লাইভ কোডসহ দেখানো হবে।
+
+</p>
+
+</section>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>
+
+📘 JavaScript কী?
+
+</h2>
+
+<p>
+
+JavaScript হলো ওয়েবসাইটকে জীবন্ত করার ভাষা।
+
+HTML হলো মানুষের শরীর।
+
+CSS হলো পোশাক।
+
+JavaScript হলো মানুষের মস্তিষ্ক।
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+🎯 এই কোর্সে যা থাকবে
+
+</h2>
+
+<p>
+
+✔ ভ্যারিয়েবল
+
+✔ ডাটা টাইপ
+
+✔ অপারেটর
+
+✔ লুপ
+
+✔ ফাংশন
+
+✔ DOM
+
+✔ API
+
+✔ Async
+
+✔ Project
+
+✔ Interview
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+
+😂 মজার উদাহরণ
+
+</h2>
+
+<p>
+
+ধরো তোমার কাছে একটি ব্যাগ আছে।
+
+ব্যাগের নাম = Variable
+
+ভেতরের জিনিস = Data
+
+ব্যাগের নাম ধরে যখন খুশি জিনিস বের করতে পারবে।
+
+এটাই Variable।
+
+</p>
+
+</div>
+
+</div>
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১
+
+JavaScript পরিচিতি
+
+</h2>
+
+<p>
+
+JavaScript এমন একটি Programming Language যা Browser বুঝতে পারে।
+
+তুমি যখন Button চাপো,
+
+Animation চলে,
+
+Form কাজ করে,
+
+Game চলে,
+
+সবকিছুর পেছনে JavaScript কাজ করে।
+
+</p>
+
+<div class="note">
+
+<b>মনে রাখো</b>
+
+HTML = Structure
+
+CSS = Design
+
+JavaScript = Brain
+
+</div>
+
+<div class="code">
+
+&lt;script&gt;
+
+alert("হ্যালো বাংলাদেশ");
+
+&lt;/script&gt;
+
+</div>
+
+<button onclick="runExample()">
+
+উদাহরণ চালাও
+
+</button>
+
+<textarea id="editor">
+
+<h1>Hello Bangladesh</h1>
+
+<script>
+
+document.body.style.background="skyblue";
+
+</script>
+
+</textarea>
+
+<iframe id="output"></iframe>
+
+</section>
+
+<script>
+
+function runExample(){
+
+let code=document.getElementById("editor").value;
+
+document.getElementById("output").srcdoc=code;
+
+}
+
+</script>
+
+<footer>
+
+Part 1 চলমান...
+
+</footer>
+
+</div>
+
+
+<!-- ========================= -->
+<!-- Part 2 : JavaScript Basics -->
+<!-- এই অংশটি Part 1-এর </footer> এর আগে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ২ : JavaScript কোথায় লিখবো?</h2>
+
+<p>
+
+JavaScript লেখার ৩টি উপায় আছে।
+
+<br><br>
+
+১. Inline
+
+<br>
+
+২. Internal
+
+<br>
+
+৩. External
+
+</p>
+
+<div class="note">
+
+<b>সবচেয়ে ভালো উপায়:</b>
+
+External JavaScript File (app.js)
+
+কিন্তু আমাদের এই প্রজেক্টে সবকিছু একটিমাত্র index.html ফাইলে থাকবে।
+
+</div>
+
+<div class="code">
+
+&lt;script&gt;
+
+console.log("আমি JavaScript");
+
+&lt;/script&gt;
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩
+
+Console কী?
+
+</h2>
+
+<p>
+
+Console হচ্ছে Programmer-এর বন্ধু।
+
+এখানে আমরা Debug করি।
+
+Output দেখি।
+
+Error দেখি।
+
+</p>
+
+<div class="note">
+
+Chrome Browser
+
+F12
+
+↓
+
+Console
+
+</div>
+
+<div class="code">
+
+console.log("Hello");
+
+console.log(100);
+
+console.log(true);
+
+</div>
+
+<button onclick="consoleExample()">
+
+Console Example
+
+</button>
+
+<p id="consoleOutput"></p>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪
+
+Variable
+
+</h2>
+
+<p>
+
+Variable মানে একটি Box।
+
+যেখানে Data রাখা হয়।
+
+</p>
+
+<div class="note">
+
+ধরো—
+
+তোমার কাছে একটি School Bag আছে।
+
+Bag-এর নাম = student
+
+Bag-এর ভেতরে বই = Data
+
+</div>
+
+<div class="code">
+
+let student="Ali";
+
+console.log(student);
+
+</div>
+
+<div class="quiz">
+
+<h3>
+
+Quiz
+
+</h3>
+
+<p>
+
+Variable রাখার জন্য কোন Keyword সবচেয়ে বেশি ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="checkVariable(1)">
+
+var
+
+</div>
+
+<div class="option" onclick="checkVariable(2)">
+
+let
+
+</div>
+
+<div class="option" onclick="checkVariable(3)">
+
+goto
+
+</div>
+
+<p id="variableResult"></p>
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫
+
+let
+
+</h2>
+
+<p>
+
+let হচ্ছে Modern JavaScript-এর Variable Keyword।
+
+</p>
+
+<div class="code">
+
+let age=20;
+
+age=25;
+
+console.log(age);
+
+</div>
+
+<div class="note">
+
+let-এর Value পরিবর্তন করা যায়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬
+
+const
+
+</h2>
+
+<p>
+
+const দিয়ে এমন Variable বানানো হয় যার Value পরিবর্তন করা যাবে না।
+
+</p>
+
+<div class="code">
+
+const country="Bangladesh";
+
+console.log(country);
+
+</div>
+
+<div class="note">
+
+country="India";
+
+❌ Error
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭
+
+var
+
+</h2>
+
+<p>
+
+পুরোনো JavaScript-এ var ব্যবহার হতো।
+
+বর্তমানে সাধারণত let ও const ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+var x=10;
+
+console.log(x);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮
+
+Data Type
+
+</h2>
+
+<p>
+
+JavaScript-এ বিভিন্ন ধরনের Data থাকে।
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+String
+
+</div>
+
+<div class="card">
+
+Number
+
+</div>
+
+<div class="card">
+
+Boolean
+
+</div>
+
+<div class="card">
+
+Null
+
+</div>
+
+<div class="card">
+
+Undefined
+
+</div>
+
+<div class="card">
+
+Object
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function consoleExample(){
+
+document.getElementById("consoleOutput").innerHTML="Output সফলভাবে Console-এ পাঠানো হয়েছে (F12 → Console দেখো)।";
+
+console.log("বাংলা JavaScript Academy");
+
+}
+
+function checkVariable(x){
+
+if(x==2){
+
+document.getElementById("variableResult").innerHTML="✅ সঠিক উত্তর। let সবচেয়ে বেশি ব্যবহার করা হয়।";
+
+}else{
+
+document.getElementById("variableResult").innerHTML="❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 2 ===== -->
+
+<!-- ========================= -->
+<!-- Part 3 : অধ্যায় ৯-১৪ -->
+<!-- এই অংশটি Part 2-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৯ : String (স্ট্রিং)</h2>
+
+<p>
+
+String হলো Text বা লেখা।
+
+যেকোনো লেখা Single Quote (' ') অথবা Double Quote (" ") এর মধ্যে লিখতে হয়।
+
+</p>
+
+<div class="note">
+
+উদাহরণ:
+
+"বাংলাদেশ"
+
+"আমি JavaScript শিখছি"
+
+</div>
+
+<div class="code">
+
+let name="Ali";
+
+console.log(name);
+
+</div>
+
+<button onclick="stringExample()">
+
+উদাহরণ চালাও
+
+</button>
+
+<p id="stringOutput"></p>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০
+
+Number
+
+</h2>
+
+<p>
+
+যেকোনো সংখ্যা Number।
+
+পূর্ণসংখ্যা অথবা দশমিক সংখ্যা দুইটাই Number।
+
+</p>
+
+<div class="code">
+
+let age=20;
+
+let price=99.99;
+
+console.log(age);
+
+console.log(price);
+
+</div>
+
+<div class="note">
+
+20
+
+50
+
+100
+
+3.14
+
+সবই Number।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১
+
+Boolean
+
+</h2>
+
+<p>
+
+Boolean-এর মাত্র দুটি মান আছে।
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+true
+
+</div>
+
+<div class="card">
+
+false
+
+</div>
+
+</div>
+
+<div class="code">
+
+let isStudent=true;
+
+console.log(isStudent);
+
+</div>
+
+<div class="note">
+
+Switch
+
+On = true
+
+Off = false
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২
+
+Undefined
+
+</h2>
+
+<p>
+
+যখন Variable তৈরি করা হয়েছে কিন্তু Value দেওয়া হয়নি তখন সেটি Undefined হয়।
+
+</p>
+
+<div class="code">
+
+let city;
+
+console.log(city);
+
+</div>
+
+<div class="note">
+
+Output:
+
+undefined
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩
+
+Null
+
+</h2>
+
+<p>
+
+Null মানে ইচ্ছাকৃতভাবে খালি রাখা হয়েছে।
+
+</p>
+
+<div class="code">
+
+let user=null;
+
+console.log(user);
+
+</div>
+
+<div class="note">
+
+Undefined = Value দেওয়া হয়নি।
+
+Null = নিজেই খালি করে দিয়েছি।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪
+
+typeof Operator
+
+</h2>
+
+<p>
+
+typeof দিয়ে জানা যায় Variable-এর Data Type কী।
+
+</p>
+
+<div class="code">
+
+let a="বাংলা";
+
+console.log(typeof a);
+
+let b=50;
+
+console.log(typeof b);
+
+let c=true;
+
+console.log(typeof c);
+
+</div>
+
+<div class="quiz">
+
+<h3>
+
+Quiz
+
+</h3>
+
+<p>
+
+typeof 100 এর Output কী হবে?
+
+</p>
+
+<div class="option" onclick="typeQuiz(1)">
+
+number
+
+</div>
+
+<div class="option" onclick="typeQuiz(2)">
+
+string
+
+</div>
+
+<div class="option" onclick="typeQuiz(3)">
+
+boolean
+
+</div>
+
+<p id="typeResult"></p>
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function stringExample(){
+
+document.getElementById("stringOutput").innerHTML="স্ট্রিং সফলভাবে বোঝা গেছে 🎉";
+
+}
+
+function typeQuiz(x){
+
+if(x===1){
+
+document.getElementById("typeResult").innerHTML="✅ একদম সঠিক! typeof 100 = number";
+
+}else{
+
+document.getElementById("typeResult").innerHTML="❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 3 ===== -->
+<!-- ========================= -->
+<!-- Part 4 : অধ্যায় ১৫-২০ -->
+<!-- এই অংশটি Part 3-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৫ : Arithmetic Operator (গাণিতিক অপারেটর)</h2>
+
+<p>
+
+Arithmetic Operator দিয়ে যোগ, বিয়োগ, গুণ, ভাগ ইত্যাদি করা হয়।
+
+</p>
+
+<div class="grid">
+
+<div class="card"><h3>+</h3><p>যোগ</p></div>
+<div class="card"><h3>-</h3><p>বিয়োগ</p></div>
+<div class="card"><h3>*</h3><p>গুণ</p></div>
+<div class="card"><h3>/</h3><p>ভাগ</p></div>
+<div class="card"><h3>%</h3><p>ভাগশেষ</p></div>
+<div class="card"><h3>**</h3><p>Power</p></div>
+
+</div>
+
+<div class="code">
+
+let a=20;
+let b=10;
+
+console.log(a+b);
+console.log(a-b);
+console.log(a*b);
+console.log(a/b);
+console.log(a%b);
+
+</div>
+
+</section>
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৬ : Assignment Operator</h2>
+
+<p>
+
+Variable-এর ভিতরে Value রাখার জন্য Assignment Operator ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let x=10;
+
+x+=5;
+
+x-=2;
+
+x*=3;
+
+x/=2;
+
+console.log(x);
+
+</div>
+
+<div class="note">
+
+= মানে Value Assign করা।
+
++= মানে আগের মানের সাথে যোগ করা।
+
+</div>
+
+</section>
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৭ : Comparison Operator</h2>
+
+<p>
+
+দুটি Value তুলনা করার জন্য Comparison Operator ব্যবহার করা হয়।
+
+</p>
+
+<div class="grid">
+
+<div class="card">==</div>
+
+<div class="card">===</div>
+
+<div class="card">!=</div>
+
+<div class="card">!==</div>
+
+<div class="card">&gt;</div>
+
+<div class="card">&lt;</div>
+
+<div class="card">&gt;=</div>
+
+<div class="card">&lt;=</div>
+
+</div>
+
+<div class="code">
+
+console.log(10==10);
+
+console.log(10=="10");
+
+console.log(10===10);
+
+console.log(10==="10");
+
+</div>
+
+<div class="note">
+
+== শুধু Value দেখে।
+
+=== Value এবং Data Type দুটোই দেখে।
+
+</div>
+
+</section>
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৮ : Logical Operator</h2>
+
+<p>
+
+একাধিক Condition একসাথে পরীক্ষা করতে Logical Operator ব্যবহার করা হয়।
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+&&
+
+<br>
+
+AND
+
+</div>
+
+<div class="card">
+
+||
+
+<br>
+
+OR
+
+</div>
+
+<div class="card">
+
+!
+
+<br>
+
+NOT
+
+</div>
+
+</div>
+
+<div class="code">
+
+let age=20;
+
+let student=true;
+
+console.log(age>=18 && student);
+
+</div>
+
+</section>
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৯ : Increment ও Decrement</h2>
+
+<p>
+
+Increment মানে ১ বাড়ানো।
+
+Decrement মানে ১ কমানো।
+
+</p>
+
+<div class="code">
+
+let i=1;
+
+i++;
+
+console.log(i);
+
+i--;
+
+console.log(i);
+
+</div>
+
+</section>
+
+<section class="chapter">
+
+<h2>অধ্যায় ২০ : Mini Calculator</h2>
+
+<p>
+
+নিচে দুটি সংখ্যা লিখে যোগফল বের করো।
+
+</p>
+
+<input id="num1" type="number" placeholder="প্রথম সংখ্যা">
+
+<br><br>
+
+<input id="num2" type="number" placeholder="দ্বিতীয় সংখ্যা">
+
+<br>
+
+<button onclick="addNumbers()">
+
+যোগফল বের করো
+
+</button>
+
+<h3 id="sumResult"></h3>
+
+</section>
+
+<script>
+
+function addNumbers(){
+
+let a=Number(document.getElementById("num1").value);
+
+let b=Number(document.getElementById("num2").value);
+
+document.getElementById("sumResult").innerHTML="ফলাফল = "+(a+b);
+
+}
+
+</script>
+
+<!-- ===== End of Part 4 ===== -->
+<!-- ========================= -->
+<!-- Part 5 : অধ্যায় ২১-২৬ -->
+<!-- এই অংশটি Part 4-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ২১ : if Statement</h2>
+
+<p>
+
+if হলো JavaScript-এর সিদ্ধান্ত নেওয়ার পদ্ধতি।
+
+যদি শর্ত সত্য (true) হয় তাহলে if-এর ভিতরের কোড চলবে।
+
+</p>
+
+<div class="note">
+
+বাস্তব উদাহরণ:
+
+যদি বৃষ্টি হয় ☔
+
+→ ছাতা নাও।
+
+যদি বৃষ্টি না হয়
+
+→ ছাতা লাগবে না।
+
+</div>
+
+<div class="code">
+
+let age = 20;
+
+if(age >= 18){
+
+console.log("তুমি ভোট দিতে পারবে");
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২২
+
+if...else
+
+</h2>
+
+<p>
+
+যদি শর্ত সত্য হয় একটি কাজ হবে,
+
+অন্যথায় অন্য কাজ হবে।
+
+</p>
+
+<div class="code">
+
+let marks = 45;
+
+if(marks >= 33){
+
+console.log("পাস");
+
+}else{
+
+console.log("ফেল");
+
+}
+
+</div>
+
+<button onclick="checkPass()">
+
+রেজাল্ট দেখো
+
+</button>
+
+<p id="passOutput"></p>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২৩
+
+else if
+
+</h2>
+
+<p>
+
+অনেকগুলো শর্ত একসাথে পরীক্ষা করতে else if ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let mark = 85;
+
+if(mark>=80){
+
+console.log("A+");
+
+}
+
+else if(mark>=70){
+
+console.log("A");
+
+}
+
+else if(mark>=60){
+
+console.log("A-");
+
+}
+
+else{
+
+console.log("Fail");
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২৪
+
+Real Life Example
+
+</h2>
+
+<p>
+
+ধরো তুমি সিনেমা হলে যাবে।
+
+</p>
+
+<div class="code">
+
+let age = 15;
+
+if(age>=18){
+
+console.log("টিকিট পাও");
+
+}else{
+
+console.log("বড়দের সাথে আসো");
+
+}
+
+</div>
+
+<div class="note">
+
+Programming মানে শুধু Code না।
+
+Programming মানে Logic.
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২৫
+
+Nested if
+
+</h2>
+
+<p>
+
+একটি if-এর ভিতরে আরেকটি if থাকলে তাকে Nested if বলে।
+
+</p>
+
+<div class="code">
+
+let age=22;
+
+let id=true;
+
+if(age>=18){
+
+if(id){
+
+console.log("প্রবেশ করতে পারবে");
+
+}
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২৬
+
+Practice Challenge
+
+</h2>
+
+<p>
+
+নিচে বয়স লিখে দেখো তুমি প্রাপ্তবয়স্ক কিনা।
+
+</p>
+
+<input
+id="ageInput"
+type="number"
+placeholder="তোমার বয়স">
+
+<br><br>
+
+<button onclick="checkAge()">
+
+চেক করো
+
+</button>
+
+<h3 id="ageResult"></h3>
+
+</section>
+
+
+
+<script>
+
+function checkPass(){
+
+let marks=45;
+
+if(marks>=33){
+
+document.getElementById("passOutput").innerHTML="✅ অভিনন্দন! তুমি পাস করেছ।";
+
+}else{
+
+document.getElementById("passOutput").innerHTML="❌ দুঃখিত, তুমি ফেল করেছ।";
+
+}
+
+}
+
+function checkAge(){
+
+let age=Number(document.getElementById("ageInput").value);
+
+if(age>=18){
+
+document.getElementById("ageResult").innerHTML="🟢 তুমি প্রাপ্তবয়স্ক।";
+
+}else{
+
+document.getElementById("ageResult").innerHTML="🔴 তুমি এখনও প্রাপ্তবয়স্ক নও।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 5 ===== --><!-- ========================= -->
+<!-- Part 6 : অধ্যায় ২৭-৩২ -->
+<!-- এই অংশটি Part 5-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ২৭ : switch Statement</h2>
+
+<p>
+
+যখন অনেকগুলো নির্দিষ্ট Condition থাকে তখন switch ব্যবহার করা হয়।
+
+এটি অনেক সময় if...else থেকে পরিষ্কার ও দ্রুত পড়া যায়।
+
+</p>
+
+<div class="note">
+
+বাস্তব উদাহরণ:
+
+ATM Machine
+
+১ = Balance
+
+২ = Withdraw
+
+৩ = Deposit
+
+৪ = Exit
+
+</div>
+
+<div class="code">
+
+let day=3;
+
+switch(day){
+
+case 1:
+console.log("শনিবার");
+break;
+
+case 2:
+console.log("রবিবার");
+break;
+
+case 3:
+console.log("সোমবার");
+break;
+
+default:
+console.log("দিন পাওয়া যায়নি");
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২৮
+
+Ternary Operator
+
+</h2>
+
+<p>
+
+ছোট if...else লেখার সুন্দর উপায় হলো Ternary Operator।
+
+</p>
+
+<div class="code">
+
+let age=20;
+
+let result = age>=18 ? "Adult" : "Child";
+
+console.log(result);
+
+</div>
+
+<div class="note">
+
+Condition ?
+
+True হলে এই অংশ
+
+:
+
+False হলে এই অংশ
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২৯
+
+for Loop
+
+</h2>
+
+<p>
+
+একই কাজ বারবার করার জন্য Loop ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+for(let i=1;i<=5;i++){
+
+console.log(i);
+
+}
+
+</div>
+
+<button onclick="runForLoop()">
+
+Run Loop
+
+</button>
+
+<div class="code" id="forOutput">
+
+Output এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩০
+
+while Loop
+
+</h2>
+
+<p>
+
+Condition সত্য থাকা পর্যন্ত while Loop চলতে থাকে।
+
+</p>
+
+<div class="code">
+
+let i=1;
+
+while(i<=5){
+
+console.log(i);
+
+i++;
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩১
+
+do...while Loop
+
+</h2>
+
+<p>
+
+do...while অন্তত একবার অবশ্যই চলবে।
+
+</p>
+
+<div class="code">
+
+let i=1;
+
+do{
+
+console.log(i);
+
+i++;
+
+}
+
+while(i<=5);
+
+</div>
+
+<div class="note">
+
+while আগে Condition দেখে।
+
+do...while আগে Code চালায়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩২
+
+Loop Practice
+
+</h2>
+
+<p>
+
+১ থেকে ১০ পর্যন্ত সংখ্যা প্রিন্ট করো।
+
+</p>
+
+<button onclick="practiceLoop()">
+
+Show Numbers
+
+</button>
+
+<div class="code" id="practiceOutput">
+
+এখানে Output আসবে...
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function runForLoop(){
+
+let text="";
+
+for(let i=1;i<=5;i++){
+
+text+=i+" ";
+
+}
+
+document.getElementById("forOutput").innerHTML=text;
+
+}
+
+
+
+function practiceLoop(){
+
+let text="";
+
+for(let i=1;i<=10;i++){
+
+text+=i+" ";
+
+}
+
+document.getElementById("practiceOutput").innerHTML=text;
+
+}
+
+</script>
+
+<!-- ===== End of Part 6 ===== --><!-- ========================= -->
+<!-- Part 7 : অধ্যায় ৩৩-৩৮ -->
+<!-- এই অংশটি Part 6-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৩৩ : Function কী?</h2>
+
+<p>
+
+Function হলো এমন একটি কোডের ব্লক যেটি একবার লিখে যতবার খুশি ব্যবহার করা যায়।
+
+</p>
+
+<div class="note">
+
+🍜 বাস্তব উদাহরণ
+
+ধরো তোমার বাড়িতে একটি রাইস কুকার আছে।
+
+প্রতিবার নতুন করে রান্নার নিয়ম লিখতে হয় না।
+
+শুধু Switch On করলেই একই কাজ বারবার হয়।
+
+Function-ও ঠিক তেমন।
+
+</div>
+
+<div class="code">
+
+function sayHello(){
+
+console.log("হ্যালো বাংলাদেশ");
+
+}
+
+sayHello();
+
+</div>
+
+<button onclick="sayHelloDemo()">
+
+Function চালাও
+
+</button>
+
+<p id="helloResult"></p>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩৪
+
+Function Parameter
+
+</h2>
+
+<p>
+
+Parameter হলো Function-এর ইনপুট।
+
+</p>
+
+<div class="code">
+
+function welcome(name){
+
+console.log("স্বাগতম "+name);
+
+}
+
+welcome("Ali");
+
+welcome("Rahim");
+
+</div>
+
+<div class="note">
+
+Parameter = খালি বাক্স
+
+Argument = আসল Value
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩৫
+
+Return
+
+</h2>
+
+<p>
+
+Return Function থেকে Result ফেরত পাঠায়।
+
+</p>
+
+<div class="code">
+
+function add(a,b){
+
+return a+b;
+
+}
+
+let total=add(20,30);
+
+console.log(total);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩৬
+
+Function Practice
+
+</h2>
+
+<p>
+
+নিচে দুটি সংখ্যা লিখে Function দিয়ে যোগ করো।
+
+</p>
+
+<input id="fa" type="number" placeholder="প্রথম সংখ্যা">
+
+<br><br>
+
+<input id="fb" type="number" placeholder="দ্বিতীয় সংখ্যা">
+
+<br><br>
+
+<button onclick="functionAdd()">
+
+Function দিয়ে যোগ
+
+</button>
+
+<h3 id="functionResult"></h3>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩৭
+
+Arrow Function
+
+</h2>
+
+<p>
+
+ES6-এ Arrow Function এসেছে।
+
+এটি ছোট ও সুন্দরভাবে Function লেখার উপায়।
+
+</p>
+
+<div class="code">
+
+const square=(n)=>{
+
+return n*n;
+
+}
+
+console.log(square(5));
+
+</div>
+
+<div class="note">
+
+() => {}
+
+এই চিহ্ন দেখলেই বুঝবে Arrow Function।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৩৮
+
+Quiz
+
+</h2>
+
+<p>
+
+Function কোন Keyword দিয়ে তৈরি হয়?
+
+</p>
+
+<div class="option" onclick="functionQuiz(1)">
+
+loop
+
+</div>
+
+<div class="option" onclick="functionQuiz(2)">
+
+function
+
+</div>
+
+<div class="option" onclick="functionQuiz(3)">
+
+class
+
+</div>
+
+<p id="functionQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function sayHelloDemo(){
+
+document.getElementById("helloResult").innerHTML="👋 হ্যালো! Function সফলভাবে কাজ করেছে।";
+
+}
+
+function functionAdd(){
+
+let a=Number(document.getElementById("fa").value);
+
+let b=Number(document.getElementById("fb").value);
+
+function add(x,y){
+
+return x+y;
+
+}
+
+document.getElementById("functionResult").innerHTML="ফলাফল = "+add(a,b);
+
+}
+
+function functionQuiz(answer){
+
+if(answer===2){
+
+document.getElementById("functionQuizResult").innerHTML="✅ সঠিক! Function তৈরির Keyword হলো <b>function</b>।";
+
+}else{
+
+document.getElementById("functionQuizResult").innerHTML="❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 7 ===== --><!-- ========================= -->
+<!-- Part 8 : অধ্যায় ৩৯-৪৪ -->
+<!-- এই অংশটি Part 7-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৩৯ : Scope (স্কোপ)</h2>
+
+<p>
+
+Scope মানে একটি Variable কোথায় ব্যবহার করা যাবে।
+
+JavaScript-এ মূলত তিন ধরনের Scope রয়েছে।
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Global Scope</h3>
+<p>সব জায়গা থেকে ব্যবহার করা যায়।</p>
+</div>
+
+<div class="card">
+<h3>Function Scope</h3>
+<p>শুধু Function-এর ভিতরে কাজ করে।</p>
+</div>
+
+<div class="card">
+<h3>Block Scope</h3>
+<p>শুধু { } এর ভিতরে কাজ করে।</p>
+</div>
+
+</div>
+
+<div class="code">
+
+let country="বাংলাদেশ";
+
+function show(){
+
+let city="ঢাকা";
+
+console.log(country);
+
+console.log(city);
+
+}
+
+show();
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪০
+
+Array (অ্যারে)
+
+</h2>
+
+<p>
+
+একটি Variable-এ অনেকগুলো Data রাখার জন্য Array ব্যবহার করা হয়।
+
+</p>
+
+<div class="note">
+
+🍎 বাস্তব উদাহরণ
+
+একটি ফলের ঝুড়িতে
+
+🍎 আপেল
+
+🥭 আম
+
+🍌 কলা
+
+সব একসাথে রাখা যায়।
+
+এই ঝুড়িটাই Array।
+
+</div>
+
+<div class="code">
+
+let fruits=[
+"আম",
+"কলা",
+"আপেল",
+"লিচু"
+];
+
+console.log(fruits);
+
+</div>
+
+<button onclick="showArray()">
+
+ফল দেখাও
+
+</button>
+
+<div class="code" id="arrayResult">
+
+এখানে ফল দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪১
+
+Array Index
+
+</h2>
+
+<p>
+
+Array-এর গণনা ০ (Zero) থেকে শুরু হয়।
+
+</p>
+
+<div class="code">
+
+let color=[
+"লাল",
+"সবুজ",
+"নীল"
+];
+
+console.log(color[0]);
+
+console.log(color[1]);
+
+console.log(color[2]);
+
+</div>
+
+<div class="note">
+
+মনে রাখো:
+
+প্রথম Item = 0
+
+দ্বিতীয় Item = 1
+
+তৃতীয় Item = 2
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪২
+
+Array Length
+
+</h2>
+
+<p>
+
+length দিয়ে Array-এ মোট কয়টি Item আছে জানা যায়।
+
+</p>
+
+<div class="code">
+
+let fruits=[
+"আম",
+"আপেল",
+"কলা",
+"কমলা"
+];
+
+console.log(fruits.length);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪৩
+
+push()
+
+</h2>
+
+<p>
+
+Array-এর শেষে নতুন Data যোগ করতে push() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let game=["Free Fire"];
+
+game.push("PUBG");
+
+game.push("Minecraft");
+
+console.log(game);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪৪
+
+pop()
+
+</h2>
+
+<p>
+
+Array-এর শেষ Item মুছে ফেলতে pop() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let game=[
+"Free Fire",
+"PUBG",
+"Minecraft"
+];
+
+game.pop();
+
+console.log(game);
+
+</div>
+
+<div class="quiz">
+
+<h3>
+
+Quiz
+
+</h3>
+
+<p>
+
+Array-এর শেষে নতুন Item যোগ করতে কোন Method ব্যবহার হয়?
+
+</p>
+
+<div class="option" onclick="arrayQuiz(1)">
+
+push()
+
+</div>
+
+<div class="option" onclick="arrayQuiz(2)">
+
+pop()
+
+</div>
+
+<div class="option" onclick="arrayQuiz(3)">
+
+shift()
+
+</div>
+
+<p id="arrayQuizResult"></p>
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function showArray(){
+
+let fruits=[
+"🥭 আম",
+"🍎 আপেল",
+"🍌 কলা",
+"🍍 আনারস"
+];
+
+document.getElementById("arrayResult").innerHTML=fruits.join("<br>");
+
+}
+
+function arrayQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("arrayQuizResult").innerHTML="✅ সঠিক! push() দিয়ে Array-এর শেষে নতুন Item যোগ করা হয়।";
+
+}else{
+
+document.getElementById("arrayQuizResult").innerHTML="❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 8 ===== -->
+<!-- ========================= -->
+<!-- Part 9 : অধ্যায় ৪৫-৫০ -->
+<!-- এই অংশটি Part 8-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৪৫ : shift() Method</h2>
+
+<p>
+
+shift() Array-এর প্রথম Item মুছে দেয়।
+
+</p>
+
+<div class="note">
+
+মনে রাখার সহজ উপায় 😊
+
+shift = সামনে থেকে Remove
+
+pop = পিছন থেকে Remove
+
+</div>
+
+<div class="code">
+
+let fruits=[
+"🍎 আপেল",
+"🥭 আম",
+"🍌 কলা"
+];
+
+fruits.shift();
+
+console.log(fruits);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪৬
+
+unshift()
+
+</h2>
+
+<p>
+
+Array-এর শুরুতে নতুন Item যোগ করতে unshift() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let fruits=[
+"🥭 আম",
+"🍌 কলা"
+];
+
+fruits.unshift("🍎 আপেল");
+
+console.log(fruits);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪৭
+
+splice()
+
+</h2>
+
+<p>
+
+splice() দিয়ে Array-এর যেকোনো জায়গা থেকে Item যোগ বা মুছে ফেলা যায়।
+
+</p>
+
+<div class="code">
+
+let nums=[1,2,3,4];
+
+nums.splice(2,1);
+
+console.log(nums);
+
+</div>
+
+<div class="note">
+
+splice(start, deleteCount)
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪৮
+
+slice()
+
+</h2>
+
+<p>
+
+slice() মূল Array পরিবর্তন না করে একটি নতুন Array তৈরি করে।
+
+</p>
+
+<div class="code">
+
+let fruits=[
+"আম",
+"কলা",
+"আপেল",
+"লিচু"
+];
+
+let newArray=fruits.slice(1,3);
+
+console.log(newArray);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৪৯
+
+for...of Loop
+
+</h2>
+
+<p>
+
+Array-এর প্রতিটি Item সহজে পড়ার জন্য for...of ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let fruits=[
+"আম",
+"কলা",
+"আপেল"
+];
+
+for(let fruit of fruits){
+
+console.log(fruit);
+
+}
+
+</div>
+
+<button onclick="showForOf()">
+
+Run Example
+
+</button>
+
+<div class="code" id="forOfOutput">
+
+Output এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫০
+
+Mini Project
+
+Fruit Viewer
+
+</h2>
+
+<p>
+
+বোতামে ক্লিক করলে সব ফল দেখাবে।
+
+</p>
+
+<button onclick="fruitViewer()">
+
+সব ফল দেখাও
+
+</button>
+
+<div class="code" id="fruitViewerResult">
+
+এখানে ফল দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function showForOf(){
+
+let fruits=[
+"🥭 আম",
+"🍌 কলা",
+"🍎 আপেল",
+"🍇 আঙুর",
+"🍍 আনারস"
+];
+
+let output="";
+
+for(let fruit of fruits){
+
+output+=fruit+"<br>";
+
+}
+
+document.getElementById("forOfOutput").innerHTML=output;
+
+}
+
+
+
+function fruitViewer(){
+
+let fruits=[
+"🥭 আম",
+"🍎 আপেল",
+"🍌 কলা",
+"🍇 আঙুর",
+"🍉 তরমুজ",
+"🍍 আনারস",
+"🥥 নারিকেল"
+];
+
+document.getElementById("fruitViewerResult").innerHTML=fruits.join("<br>");
+
+}
+
+</script>
+
+<!-- ===== End of Part 9 ===== -->
+<!-- ========================= -->
+<!-- Part 10 : অধ্যায় ৫১-৫৬ -->
+<!-- এই অংশটি Part 9-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৫১ : Object কী?</h2>
+
+<p>
+
+Object হলো এমন একটি Data Structure যেখানে একটি জিনিসের অনেক তথ্য একসাথে রাখা যায়।
+
+</p>
+
+<div class="note">
+
+🎓 বাস্তব উদাহরণ
+
+একজন ছাত্রের—
+
+নাম
+
+বয়স
+
+ক্লাস
+
+রোল
+
+সব একসাথে রাখার জন্য Object ব্যবহার করা হয়।
+
+</div>
+
+<div class="code">
+
+let student={
+
+name:"Ali",
+
+age:20,
+
+class:"Honours",
+
+city:"Dhaka"
+
+};
+
+console.log(student);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫২
+
+Object Property
+
+</h2>
+
+<p>
+
+Object-এর ভিতরের প্রতিটি তথ্যকে Property বলা হয়।
+
+</p>
+
+<div class="code">
+
+let car={
+
+brand:"Toyota",
+
+color:"White",
+
+price:2500000
+
+};
+
+console.log(car.brand);
+
+console.log(car.color);
+
+</div>
+
+<button onclick="showCar()">
+
+গাড়ির তথ্য দেখাও
+
+</button>
+
+<div class="code" id="carResult">
+
+এখানে তথ্য দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫৩
+
+Object Method
+
+</h2>
+
+<p>
+
+Object-এর ভিতরে Function থাকলে তাকে Method বলা হয়।
+
+</p>
+
+<div class="code">
+
+let person={
+
+name:"Ali",
+
+sayHello:function(){
+
+return "হ্যালো 👋";
+
+}
+
+};
+
+console.log(person.sayHello());
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫৪
+
+Object.keys()
+
+</h2>
+
+<p>
+
+Object.keys() দিয়ে Object-এর সব Property-এর নাম পাওয়া যায়।
+
+</p>
+
+<div class="code">
+
+let user={
+
+name:"Rahim",
+
+age:18,
+
+city:"Dhaka"
+
+};
+
+console.log(Object.keys(user));
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫৫
+
+Object.values()
+
+</h2>
+
+<p>
+
+Object.values() দিয়ে সব Value পাওয়া যায়।
+
+</p>
+
+<div class="code">
+
+let mobile={
+
+brand:"Samsung",
+
+ram:"8GB",
+
+storage:"256GB"
+
+};
+
+console.log(Object.values(mobile));
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫৬
+
+Object Quiz
+
+</h2>
+
+<p>
+
+Object-এর Property বের করতে কোন Syntax ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="objectQuiz(1)">
+
+person.name
+
+</div>
+
+<div class="option" onclick="objectQuiz(2)">
+
+person=>name
+
+</div>
+
+<div class="option" onclick="objectQuiz(3)">
+
+person-name
+
+</div>
+
+<p id="objectQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function showCar(){
+
+let car={
+
+brand:"Toyota",
+
+model:"Corolla",
+
+color:"White",
+
+price:"25,00,000 টাকা"
+
+};
+
+document.getElementById("carResult").innerHTML=
+
+"🚗 Brand : "+car.brand+
+
+"<br>📌 Model : "+car.model+
+
+"<br>🎨 Color : "+car.color+
+
+"<br>💰 Price : "+car.price;
+
+}
+
+
+
+function objectQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("objectQuizResult").innerHTML=
+
+"✅ একদম ঠিক! Dot Notation (person.name) সবচেয়ে বেশি ব্যবহার করা হয়।";
+
+}else{
+
+document.getElementById("objectQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 10 ===== -->
+<!-- ========================= -->
+<!-- Part 11 : অধ্যায় ৫৭-৬২ -->
+<!-- এই অংশটি Part 10-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৫৭ : DOM কী?</h2>
+
+<p>
+
+DOM এর পূর্ণরূপ <b>Document Object Model</b>।
+
+সহজ ভাষায়, JavaScript দিয়ে HTML-এর যেকোনো Element খুঁজে বের করে পরিবর্তন করার প্রযুক্তিকে DOM বলা হয়।
+
+</p>
+
+<div class="note">
+
+🏠 বাস্তব উদাহরণ
+
+ধরো HTML হলো একটি বাড়ি।
+
+DOM হলো সেই বাড়ির প্রতিটি রুমের চাবি।
+
+JavaScript সেই চাবি দিয়ে দরজা খুলে ভেতরের জিনিস পরিবর্তন করতে পারে।
+
+</div>
+
+<div class="code">
+
+document.getElementById("title");
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫৮
+
+getElementById()
+
+</h2>
+
+<p>
+
+ID ব্যবহার করে HTML Element নির্বাচন করা হয়।
+
+</p>
+
+<div class="code">
+
+&lt;h2 id="demo"&gt;
+
+হ্যালো
+
+&lt;/h2&gt;
+
+document.getElementById("demo");
+
+</div>
+
+<h3 id="demoText">
+
+আমি পরিবর্তনের অপেক্ষায় আছি 😊
+
+</h3>
+
+<button onclick="changeText()">
+
+লেখা পরিবর্তন করো
+
+</button>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৫৯
+
+innerHTML
+
+</h2>
+
+<p>
+
+innerHTML দিয়ে HTML-এর ভিতরের লেখা বা HTML পরিবর্তন করা যায়।
+
+</p>
+
+<div class="code">
+
+document.getElementById("demo").innerHTML="বাংলাদেশ";
+
+</div>
+
+<div id="htmlOutput" class="note">
+
+এখানে নতুন লেখা আসবে...
+
+</div>
+
+<button onclick="changeHTML()">
+
+innerHTML চালাও
+
+</button>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬০
+
+style পরিবর্তন
+
+</h2>
+
+<p>
+
+JavaScript দিয়ে CSS-ও পরিবর্তন করা যায়।
+
+</p>
+
+<div class="code">
+
+element.style.color="red";
+
+element.style.background="yellow";
+
+</div>
+
+<div id="styleBox"
+style="
+margin-top:20px;
+padding:25px;
+border-radius:20px;
+background:#eee;
+text-align:center;
+font-size:22px;
+">
+
+আমি একটি Box
+
+</div>
+
+<button onclick="changeStyle()">
+
+Style পরিবর্তন করো
+
+</button>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬১
+
+onclick Event
+
+</h2>
+
+<p>
+
+যখন User কোনো Button-এ Click করে তখন onclick Event চালু হয়।
+
+</p>
+
+<div class="code">
+
+button.onclick=function(){
+
+alert("Hello");
+
+}
+
+</div>
+
+<button onclick="eventDemo()">
+
+Click Me 🎉
+
+</button>
+
+<p id="eventResult"></p>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬২
+
+DOM Quiz
+
+</h2>
+
+<p>
+
+HTML Element ID দিয়ে নির্বাচন করতে কোন Method ব্যবহার হয়?
+
+</p>
+
+<div class="option" onclick="domQuiz(1)">
+
+getElementById()
+
+</div>
+
+<div class="option" onclick="domQuiz(2)">
+
+queryLoop()
+
+</div>
+
+<div class="option" onclick="domQuiz(3)">
+
+selectHtml()
+
+</div>
+
+<p id="domQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function changeText(){
+
+document.getElementById("demoText").innerHTML="🎉 JavaScript সফলভাবে HTML পরিবর্তন করেছে!";
+
+}
+
+function changeHTML(){
+
+document.getElementById("htmlOutput").innerHTML="<b style='color:#007aff;'>বাংলা JavaScript Academy ❤️</b>";
+
+}
+
+function changeStyle(){
+
+let box=document.getElementById("styleBox");
+
+box.style.background="#007aff";
+
+box.style.color="white";
+
+box.style.transform="scale(1.05)";
+
+}
+
+function eventDemo(){
+
+document.getElementById("eventResult").innerHTML="✅ Button Click Event সফলভাবে কাজ করেছে।";
+
+}
+
+function domQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("domQuizResult").innerHTML="✅ সঠিক উত্তর!";
+
+}else{
+
+document.getElementById("domQuizResult").innerHTML="❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 11 ===== -->
+<!-- ========================= -->
+<!-- Part 12 : অধ্যায় ৬৩-৬৮ -->
+<!-- এই অংশটি Part 11-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৬৩ : querySelector()</h2>
+
+<p>
+
+querySelector() দিয়ে CSS Selector ব্যবহার করে HTML Element নির্বাচন করা যায়।
+
+এটি JavaScript-এর সবচেয়ে জনপ্রিয় Method-গুলোর একটি।
+
+</p>
+
+<div class="note">
+
+তুমি ID, Class, Tag—সবকিছুই নির্বাচন করতে পারবে।
+
+</div>
+
+<div class="code">
+
+const title=document.querySelector("h1");
+
+console.log(title);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬৪
+
+querySelectorAll()
+
+</h2>
+
+<p>
+
+যদি একসাথে অনেকগুলো Element নির্বাচন করতে চাও, তাহলে querySelectorAll() ব্যবহার করো।
+
+</p>
+
+<div class="code">
+
+const cards=document.querySelectorAll(".card");
+
+console.log(cards.length);
+
+</div>
+
+<div class="note">
+
+এটি একটি NodeList Return করে।
+
+Loop ব্যবহার করে সব Element নিয়ে কাজ করা যায়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬৫
+
+textContent
+
+</h2>
+
+<p>
+
+textContent শুধুমাত্র Text পরিবর্তন করে।
+
+HTML Tag Render করে না।
+
+</p>
+
+<div class="code">
+
+let box=document.getElementById("textBox");
+
+box.textContent="আমি নতুন লেখা";
+
+</div>
+
+<div id="textBox"
+class="note">
+
+আমি পুরোনো লেখা।
+
+</div>
+
+<button onclick="changeTextContent()">
+
+Text পরিবর্তন করো
+
+</button>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬৬
+
+classList
+
+</h2>
+
+<p>
+
+JavaScript দিয়ে CSS Class যোগ বা বাদ দেওয়ার জন্য classList ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+box.classList.add("active");
+
+box.classList.remove("active");
+
+box.classList.toggle("active");
+
+</div>
+
+<div id="classDemo"
+style="
+margin-top:20px;
+padding:25px;
+background:#f0f0f0;
+border-radius:20px;
+transition:.3s;
+">
+
+আমি একটি Box
+
+</div>
+
+<button onclick="toggleBox()">
+
+Class Toggle
+
+</button>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬৭
+
+createElement()
+
+</h2>
+
+<p>
+
+JavaScript দিয়ে নতুন HTML Element তৈরি করতে createElement() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let p=document.createElement("p");
+
+p.textContent="নতুন Paragraph";
+
+document.body.appendChild(p);
+
+</div>
+
+<button onclick="createParagraph()">
+
+নতুন Paragraph যোগ করো
+
+</button>
+
+<div id="newParagraphArea"></div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৬৮
+
+DOM Challenge
+
+</h2>
+
+<p>
+
+নিচের Button-এ Click করলে একটি সুন্দর Success Message দেখাও।
+
+</p>
+
+<button onclick="domChallenge()">
+
+Challenge Run
+
+</button>
+
+<div id="challengeResult"
+class="note">
+
+এখানে Result আসবে...
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function changeTextContent(){
+
+document.getElementById("textBox").textContent="🎉 textContent সফলভাবে কাজ করেছে!";
+
+}
+
+function toggleBox(){
+
+let box=document.getElementById("classDemo");
+
+box.classList.toggle("active");
+
+if(box.classList.contains("active")){
+
+box.style.background="#34c759";
+box.style.color="#fff";
+box.style.transform="scale(1.05)";
+
+}else{
+
+box.style.background="#f0f0f0";
+box.style.color="#222";
+box.style.transform="scale(1)";
+
+}
+
+}
+
+function createParagraph(){
+
+let p=document.createElement("p");
+
+p.textContent="✅ JavaScript নতুন একটি Paragraph তৈরি করেছে।";
+
+p.style.marginTop="15px";
+
+document.getElementById("newParagraphArea").appendChild(p);
+
+}
+
+function domChallenge(){
+
+document.getElementById("challengeResult").innerHTML="🎉 অভিনন্দন! তুমি DOM Manipulation সফলভাবে শিখছ।";
+
+}
+
+</script>
+
+<!-- ===== End of Part 12 ===== -->
+
+<!-- ========================= -->
+<!-- Part 13 : অধ্যায় ৬৯-৭৪ -->
+<!-- এই অংশটি Part 12-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৬৯ : Event Listener</h2>
+
+<p>
+
+addEventListener() হলো Event যোগ করার সবচেয়ে আধুনিক এবং Professional উপায়।
+
+এটি একই Element-এ একাধিক Event যোগ করতে দেয়।
+
+</p>
+
+<div class="note">
+
+🎯 মনে রাখো
+
+onclick = একটি Event
+
+addEventListener() = যত খুশি Event
+
+</div>
+
+<div class="code">
+
+const btn=document.getElementById("eventBtn");
+
+btn.addEventListener("click",function(){
+
+console.log("Button Click হয়েছে");
+
+});
+
+</div>
+
+<button id="eventBtn">
+
+আমাকে ক্লিক করো
+
+</button>
+
+<p id="eventMessage"></p>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭০
+
+Input Value
+
+</h2>
+
+<p>
+
+Input Box-এর Value পাওয়ার জন্য value Property ব্যবহার করা হয়।
+
+</p>
+
+<input
+
+id="studentName"
+
+type="text"
+
+placeholder="তোমার নাম লিখো">
+
+<br><br>
+
+<button onclick="showName()">
+
+দেখাও
+
+</button>
+
+<div class="note" id="nameResult">
+
+এখানে তোমার নাম দেখাবে...
+
+</div>
+
+<div class="code">
+
+let name=document.getElementById("studentName").value;
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭১
+
+Template Literal
+
+</h2>
+
+<p>
+
+Backtick (` `) ব্যবহার করে সহজে String তৈরি করা যায়।
+
+</p>
+
+<div class="code">
+
+let name="Ali";
+
+let age=20;
+
+console.log(`আমার নাম ${name} এবং আমার বয়স ${age}`);
+
+</div>
+
+<div class="note">
+
+${ }
+
+এর ভিতরে Variable লিখতে হয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭২
+
+Math Object
+
+</h2>
+
+<p>
+
+Math Object দিয়ে অনেক ধরনের গাণিতিক কাজ করা যায়।
+
+</p>
+
+<div class="grid">
+
+<div class="card">Math.random()</div>
+
+<div class="card">Math.floor()</div>
+
+<div class="card">Math.ceil()</div>
+
+<div class="card">Math.round()</div>
+
+<div class="card">Math.max()</div>
+
+<div class="card">Math.min()</div>
+
+</div>
+
+<button onclick="randomNumber()">
+
+Random Number
+
+</button>
+
+<div class="code" id="randomOutput">
+
+এখানে সংখ্যা দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭৩
+
+Random Game
+
+</h2>
+
+<p>
+
+১ থেকে ১০-এর মধ্যে একটি Random সংখ্যা তৈরি হবে।
+
+</p>
+
+<button onclick="guessNumber()">
+
+Generate
+
+</button>
+
+<div class="note" id="guessResult">
+
+Game Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭৪
+
+Quiz
+
+</h2>
+
+<p>
+
+Random সংখ্যা তৈরি করতে কোন Method ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="mathQuiz(1)">
+
+Math.random()
+
+</div>
+
+<div class="option" onclick="mathQuiz(2)">
+
+Math.plus()
+
+</div>
+
+<div class="option" onclick="mathQuiz(3)">
+
+Math.number()
+
+</div>
+
+<p id="mathQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+document.getElementById("eventBtn").addEventListener("click",function(){
+
+document.getElementById("eventMessage").innerHTML="🎉 addEventListener সফলভাবে কাজ করেছে!";
+
+});
+
+function showName(){
+
+let name=document.getElementById("studentName").value.trim();
+
+if(name===""){
+
+document.getElementById("nameResult").innerHTML="⚠️ আগে তোমার নাম লিখো।";
+
+return;
+
+}
+
+document.getElementById("nameResult").innerHTML=`👋 স্বাগতম, <b>${name}</b>!`;
+
+}
+
+function randomNumber(){
+
+let number=Math.floor(Math.random()*100)+1;
+
+document.getElementById("randomOutput").innerHTML="🎲 Random Number : "+number;
+
+}
+
+function guessNumber(){
+
+let number=Math.floor(Math.random()*10)+1;
+
+document.getElementById("guessResult").innerHTML="🎯 Generated Number : "+number;
+
+}
+
+function mathQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("mathQuizResult").innerHTML="✅ সঠিক! Math.random() Random সংখ্যা তৈরি করে।";
+
+}else{
+
+document.getElementById("mathQuizResult").innerHTML="❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 13 ===== -->
+<!-- ========================= -->
+<!-- Part 14 : অধ্যায় ৭৫-৮০ -->
+<!-- এই অংশটি Part 13-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৭৫ : String Method</h2>
+
+<p>
+
+JavaScript-এ String-এর উপর কাজ করার জন্য অনেক Built-in Method রয়েছে।
+
+</p>
+
+<div class="grid">
+
+<div class="card">length</div>
+
+<div class="card">toUpperCase()</div>
+
+<div class="card">toLowerCase()</div>
+
+<div class="card">trim()</div>
+
+<div class="card">includes()</div>
+
+<div class="card">replace()</div>
+
+</div>
+
+<div class="code">
+
+let text="বাংলা JavaScript";
+
+console.log(text.length);
+
+console.log(text.toUpperCase());
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭৬
+
+length
+
+</h2>
+
+<p>
+
+length দিয়ে একটি String-এ মোট কতগুলো Character আছে তা জানা যায়।
+
+</p>
+
+<input
+id="lengthInput"
+type="text"
+placeholder="কিছু লিখো">
+
+<br><br>
+
+<button onclick="countLength()">
+
+Character গণনা
+
+</button>
+
+<div class="note" id="lengthResult">
+
+এখানে ফলাফল দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭৭
+
+toUpperCase()
+
+</h2>
+
+<p>
+
+সব অক্ষরকে বড় হাতের অক্ষরে রূপান্তর করে।
+
+</p>
+
+<div class="code">
+
+let name="javascript";
+
+console.log(name.toUpperCase());
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭৮
+
+toLowerCase()
+
+</h2>
+
+<p>
+
+সব অক্ষরকে ছোট হাতের অক্ষরে রূপান্তর করে।
+
+</p>
+
+<div class="code">
+
+let name="JAVASCRIPT";
+
+console.log(name.toLowerCase());
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৭৯
+
+trim()
+
+</h2>
+
+<p>
+
+String-এর শুরু এবং শেষের অতিরিক্ত Space মুছে দেয়।
+
+</p>
+
+<div class="code">
+
+let text="   Hello   ";
+
+console.log(text.trim());
+
+</div>
+
+<div class="note">
+
+⚡ Form Validation-এ trim() অনেক ব্যবহার হয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮০
+
+Mini Project
+
+Text Analyzer
+
+</h2>
+
+<p>
+
+নিচে কিছু লিখে Analyze করো।
+
+</p>
+
+<textarea
+id="textAnalyzer"
+placeholder="এখানে লিখো..."></textarea>
+
+<button onclick="analyzeText()">
+
+Analyze
+
+</button>
+
+<div class="code" id="analyzeResult">
+
+এখানে Result দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function countLength(){
+
+let text=document.getElementById("lengthInput").value;
+
+document.getElementById("lengthResult").innerHTML=
+
+"মোট Character : <b>"+text.length+"</b>";
+
+}
+
+
+
+function analyzeText(){
+
+let text=document.getElementById("textAnalyzer").value;
+
+let words=text.trim()===""
+?0
+:text.trim().split(/\s+/).length;
+
+let characters=text.length;
+
+document.getElementById("analyzeResult").innerHTML=
+
+"📝 Character : "+characters+
+
+"<br><br>📖 Word : "+words+
+
+"<br><br>🔠 Uppercase : "+text.toUpperCase()+
+
+"<br><br>🔡 Lowercase : "+text.toLowerCase();
+
+}
+
+</script>
+
+<!-- ===== End of Part 14 ===== -->
+<!-- ========================= -->
+<!-- Part 15 : অধ্যায় ৮১-৮৬ -->
+<!-- এই অংশটি Part 14-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৮১ : String Method - includes()</h2>
+
+<p>
+
+কোনো String-এর ভিতরে নির্দিষ্ট লেখা আছে কিনা তা জানার জন্য
+<b>includes()</b> ব্যবহার করা হয়।
+
+</p>
+
+<div class="note">
+
+😊 বাস্তব উদাহরণ
+
+ধরো তোমার বইয়ের মধ্যে "JavaScript" শব্দটি আছে কিনা খুঁজছো।
+
+includes() ঠিক সেই কাজটাই করে।
+
+</div>
+
+<div class="code">
+
+let text="আমি JavaScript শিখছি";
+
+console.log(text.includes("JavaScript"));
+
+console.log(text.includes("Python"));
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮২
+
+startsWith()
+
+</h2>
+
+<p>
+
+String কোন শব্দ দিয়ে শুরু হয়েছে তা পরীক্ষা করে।
+
+</p>
+
+<div class="code">
+
+let lang="JavaScript";
+
+console.log(lang.startsWith("Java"));
+
+console.log(lang.startsWith("Script"));
+
+</div>
+
+<button onclick="checkStartsWith()">
+
+Example Run
+
+</button>
+
+<div class="note" id="startsResult">
+
+Result এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮৩
+
+endsWith()
+
+</h2>
+
+<p>
+
+String কোন শব্দ দিয়ে শেষ হয়েছে তা পরীক্ষা করে।
+
+</p>
+
+<div class="code">
+
+let lang="JavaScript";
+
+console.log(lang.endsWith("Script"));
+
+console.log(lang.endsWith("Java"));
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮৪
+
+replace()
+
+</h2>
+
+<p>
+
+একটি শব্দের জায়গায় অন্য শব্দ বসানোর জন্য replace() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let text="আমি Java শিখছি";
+
+let result=text.replace("Java","JavaScript");
+
+console.log(result);
+
+</div>
+
+<div class="note">
+
+replace() মূল String পরিবর্তন করে না।
+
+এটি নতুন String Return করে।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮৫
+
+split()
+
+</h2>
+
+<p>
+
+একটি String-কে Array-তে রূপান্তর করার জন্য split() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let fruits="আম,কলা,আপেল";
+
+let arr=fruits.split(",");
+
+console.log(arr);
+
+</div>
+
+<button onclick="splitExample()">
+
+Split দেখাও
+
+</button>
+
+<div class="code" id="splitResult">
+
+Result এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮৬
+
+String Quiz
+
+</h2>
+
+<p>
+
+কোন Method String-কে Array-তে পরিবর্তন করে?
+
+</p>
+
+<div class="option" onclick="stringQuiz(1)">
+
+split()
+
+</div>
+
+<div class="option" onclick="stringQuiz(2)">
+
+push()
+
+</div>
+
+<div class="option" onclick="stringQuiz(3)">
+
+pop()
+
+</div>
+
+<p id="stringQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function checkStartsWith(){
+
+let lang="JavaScript";
+
+document.getElementById("startsResult").innerHTML=
+
+"JavaScript কি 'Java' দিয়ে শুরু? 👉 <b>"+lang.startsWith("Java")+"</b>";
+
+}
+
+
+
+function splitExample(){
+
+let fruits="🥭 আম,🍎 আপেল,🍌 কলা,🍇 আঙুর";
+
+let arr=fruits.split(",");
+
+document.getElementById("splitResult").innerHTML=
+
+arr.join("<br>");
+
+}
+
+
+
+function stringQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("stringQuizResult").innerHTML=
+
+"✅ একদম ঠিক! split() একটি String-কে Array-তে পরিবর্তন করে।";
+
+}else{
+
+document.getElementById("stringQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 15 ===== -->
+
+<!-- ========================= -->
+<!-- Part 16 : অধ্যায় ৮৭-৯২ -->
+<!-- এই অংশটি Part 15-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৮৭ : Array Method - map()</h2>
+
+<p>
+
+<b>map()</b> JavaScript-এর সবচেয়ে গুরুত্বপূর্ণ Method-গুলোর একটি।
+
+এটি Array-এর প্রতিটি Item-এর উপর কাজ করে এবং একটি নতুন Array তৈরি করে।
+
+</p>
+
+<div class="note">
+
+🍕 বাস্তব উদাহরণ
+
+ধরো ৫ জন ছাত্রের নম্বর আছে।
+
+তুমি প্রত্যেককে ৫ নম্বর Bonus দিতে চাও।
+
+map() একবারেই সবার নম্বর পরিবর্তন করে নতুন Result তৈরি করবে।
+
+</div>
+
+<div class="code">
+
+let numbers=[10,20,30];
+
+let result=numbers.map(function(item){
+
+return item+5;
+
+});
+
+console.log(result);
+
+</div>
+
+<button onclick="mapExample()">
+
+Run Example
+
+</button>
+
+<div class="code" id="mapResult">
+
+Result এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮৮
+
+filter()
+
+</h2>
+
+<p>
+
+filter() শর্ত অনুযায়ী নতুন Array তৈরি করে।
+
+</p>
+
+<div class="code">
+
+let age=[12,18,25,15,40];
+
+let adult=age.filter(function(item){
+
+return item>=18;
+
+});
+
+console.log(adult);
+
+</div>
+
+<button onclick="filterExample()">
+
+Adult List
+
+</button>
+
+<div class="code" id="filterResult">
+
+Result এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৮৯
+
+find()
+
+</h2>
+
+<p>
+
+find() প্রথম মিল পাওয়া Item Return করে।
+
+</p>
+
+<div class="code">
+
+let numbers=[4,8,12,20];
+
+let result=numbers.find(function(item){
+
+return item>10;
+
+});
+
+console.log(result);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯০
+
+forEach()
+
+</h2>
+
+<p>
+
+forEach() Array-এর প্রতিটি Item-এর উপর Loop চালায়।
+
+</p>
+
+<div class="code">
+
+let fruits=["আম","কলা","আপেল"];
+
+fruits.forEach(function(item){
+
+console.log(item);
+
+});
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯১
+
+reduce()
+
+</h2>
+
+<p>
+
+reduce() অনেকগুলো সংখ্যা যোগ, গুণ বা একটি Final Result বের করতে ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let numbers=[10,20,30];
+
+let total=numbers.reduce(function(sum,item){
+
+return sum+item;
+
+},0);
+
+console.log(total);
+
+</div>
+
+<div class="note">
+
+Shopping Cart, Total Price,
+
+Invoice,
+
+Report
+
+সবখানেই reduce() ব্যবহার হয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯২
+
+Array Challenge
+
+</h2>
+
+<p>
+
+নিচের Button-এ Click করলে ১ থেকে ১০ পর্যন্ত জোড় সংখ্যা দেখাবে।
+
+</p>
+
+<button onclick="arrayChallenge()">
+
+Run Challenge
+
+</button>
+
+<div class="code" id="arrayChallengeResult">
+
+Result এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function mapExample(){
+
+let numbers=[10,20,30,40];
+
+let result=numbers.map(function(item){
+
+return item+10;
+
+});
+
+document.getElementById("mapResult").innerHTML=result.join(" , ");
+
+}
+
+
+
+function filterExample(){
+
+let ages=[10,15,18,20,35,40];
+
+let result=ages.filter(function(item){
+
+return item>=18;
+
+});
+
+document.getElementById("filterResult").innerHTML=result.join(" , ");
+
+}
+
+
+
+function arrayChallenge(){
+
+let nums=[1,2,3,4,5,6,7,8,9,10];
+
+let even=nums.filter(function(item){
+
+return item%2===0;
+
+});
+
+document.getElementById("arrayChallengeResult").innerHTML=
+
+"জোড় সংখ্যা : <b>"+even.join(" , ")+"</b>";
+
+}
+
+</script>
+
+<!-- ===== End of Part 16 ===== -->
+<!-- ========================= -->
+<!-- Part 17 : অধ্যায় ৯৩-৯৮ -->
+<!-- এই অংশটি Part 16-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৯৩ : Date Object</h2>
+
+<p>
+
+JavaScript-এর <b>Date Object</b> দিয়ে বর্তমান তারিখ, সময়, দিন, মাস এবং বছর জানা যায়।
+
+</p>
+
+<div class="note">
+
+🕒 বাস্তব উদাহরণ
+
+মোবাইলের Clock App যেভাবে সময় দেখায়,
+
+JavaScript-এর Date Object-ও একইভাবে সময় বের করতে পারে।
+
+</div>
+
+<div class="code">
+
+let today=new Date();
+
+console.log(today);
+
+</div>
+
+<button onclick="showDateTime()">
+
+বর্তমান সময় দেখাও
+
+</button>
+
+<div class="code" id="dateResult">
+
+এখানে সময় দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯৪
+
+getFullYear()
+
+</h2>
+
+<p>
+
+বর্তমান বছর জানার জন্য getFullYear() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let year=new Date().getFullYear();
+
+console.log(year);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯৫
+
+getMonth()
+
+</h2>
+
+<p>
+
+বর্তমান মাস বের করার জন্য getMonth() ব্যবহার করা হয়।
+
+</p>
+
+<div class="note">
+
+⚠️ মনে রাখো
+
+JavaScript-এ
+
+জানুয়ারি = 0
+
+ফেব্রুয়ারি = 1
+
+...
+
+ডিসেম্বর = 11
+
+তাই সাধারণত ১ যোগ করা হয়।
+
+</div>
+
+<div class="code">
+
+let month=new Date().getMonth()+1;
+
+console.log(month);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯৬
+
+Digital Clock Project
+
+</h2>
+
+<p>
+
+নিচের Button-এ Click করলে বর্তমান সময় দেখাবে।
+
+</p>
+
+<button onclick="digitalClock()">
+
+ঘড়ি চালাও
+
+</button>
+
+<div class="note"
+id="clockResult">
+
+🕒 অপেক্ষা করছে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯৭
+
+Countdown Timer
+
+</h2>
+
+<p>
+
+৫ থেকে ১ পর্যন্ত Countdown দেখো।
+
+</p>
+
+<button onclick="countdown()">
+
+Start Countdown
+
+</button>
+
+<div class="code"
+id="countdownResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ৯৮
+
+Quiz
+
+</h2>
+
+<p>
+
+বর্তমান বছর বের করতে কোন Method ব্যবহার করা হয়?
+
+</p>
+
+<div class="option"
+onclick="dateQuiz(1)">
+
+getFullYear()
+
+</div>
+
+<div class="option"
+onclick="dateQuiz(2)">
+
+getYearNow()
+
+</div>
+
+<div class="option"
+onclick="dateQuiz(3)">
+
+currentYear()
+
+</div>
+
+<p id="dateQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function showDateTime(){
+
+let now=new Date();
+
+document.getElementById("dateResult").innerHTML=
+
+"📅 "+now.toLocaleDateString()+
+
+"<br><br>🕒 "+now.toLocaleTimeString();
+
+}
+
+
+
+function digitalClock(){
+
+let now=new Date();
+
+document.getElementById("clockResult").innerHTML=
+
+"🕒 "+now.toLocaleTimeString();
+
+}
+
+
+
+function countdown(){
+
+let count=5;
+
+let timer=setInterval(function(){
+
+document.getElementById("countdownResult").innerHTML=
+
+"⏳ "+count;
+
+count--;
+
+if(count<1){
+
+clearInterval(timer);
+
+document.getElementById("countdownResult").innerHTML=
+
+"🎉 Countdown শেষ!";
+
+}
+
+},1000);
+
+}
+
+
+
+function dateQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("dateQuizResult").innerHTML=
+
+"✅ সঠিক! getFullYear() বর্তমান বছর Return করে।";
+
+}else{
+
+document.getElementById("dateQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 17 ===== -->
+
+<!-- ========================= -->
+<!-- Part 18 : অধ্যায় ৯৯-১০৪ -->
+<!-- এই অংশটি Part 17-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ৯৯ : JSON কী?</h2>
+
+<p>
+
+JSON এর পূর্ণরূপ <b>JavaScript Object Notation</b>।
+
+এটি Data আদান-প্রদানের সবচেয়ে জনপ্রিয় Format।
+
+যখন একটি Website Server থেকে Data নিয়ে আসে, তখন বেশিরভাগ ক্ষেত্রেই JSON ব্যবহার করা হয়।
+
+</p>
+
+<div class="note">
+
+🌍 বাস্তব উদাহরণ
+
+Facebook, YouTube, Instagram, Google Map—
+
+প্রায় সব Web Application JSON ব্যবহার করে।
+
+</div>
+
+<div class="code">
+
+{
+
+"name":"Ali",
+
+"age":20,
+
+"country":"Bangladesh"
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০০
+
+JSON.parse()
+
+</h2>
+
+<p>
+
+JSON String-কে JavaScript Object-এ রূপান্তর করার জন্য JSON.parse() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let text='{"name":"Ali","age":20}';
+
+let obj=JSON.parse(text);
+
+console.log(obj.name);
+
+</div>
+
+<button onclick="parseExample()">
+
+Run Example
+
+</button>
+
+<div class="code" id="parseResult">
+
+Result এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০১
+
+JSON.stringify()
+
+</h2>
+
+<p>
+
+JavaScript Object-কে JSON String-এ পরিবর্তন করার জন্য JSON.stringify() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let user={
+
+name:"Rahim",
+
+age:22
+
+};
+
+let json=JSON.stringify(user);
+
+console.log(json);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০২
+
+LocalStorage
+
+</h2>
+
+<p>
+
+LocalStorage Browser-এ Data সংরক্ষণ করে।
+
+Browser বন্ধ করলেও Data থেকে যায়।
+
+</p>
+
+<div class="note">
+
+💡 বাস্তব উদাহরণ
+
+Dark Mode
+
+Login Status
+
+Settings
+
+Language
+
+সব LocalStorage-এ রাখা যায়।
+
+</div>
+
+<div class="code">
+
+localStorage.setItem("name","Ali");
+
+let user=localStorage.getItem("name");
+
+console.log(user);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০৩
+
+Mini Project
+
+Save Your Name
+
+</h2>
+
+<p>
+
+তোমার নাম লিখে Browser-এ Save করো।
+
+</p>
+
+<input
+id="saveNameInput"
+type="text"
+placeholder="তোমার নাম">
+
+<br><br>
+
+<button onclick="saveName()">
+
+Save
+
+</button>
+
+<button onclick="loadName()">
+
+Load
+
+</button>
+
+<div class="note"
+id="saveResult">
+
+এখানে Result দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০৪
+
+Quiz
+
+</h2>
+
+<p>
+
+Browser-এ Data Save করতে কোনটি ব্যবহার করা হয়?
+
+</p>
+
+<div class="option"
+onclick="storageQuiz(1)">
+
+LocalStorage
+
+</div>
+
+<div class="option"
+onclick="storageQuiz(2)">
+
+Calculator
+
+</div>
+
+<div class="option"
+onclick="storageQuiz(3)">
+
+Console
+
+</div>
+
+<p id="storageQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function parseExample(){
+
+let text='{"name":"Ali","age":20,"country":"Bangladesh"}';
+
+let obj=JSON.parse(text);
+
+document.getElementById("parseResult").innerHTML=
+
+"👤 নাম : "+obj.name+
+
+"<br>🎂 বয়স : "+obj.age+
+
+"<br>🌍 দেশ : "+obj.country;
+
+}
+
+
+
+function saveName(){
+
+let name=document.getElementById("saveNameInput").value.trim();
+
+localStorage.setItem("studentName",name);
+
+document.getElementById("saveResult").innerHTML=
+
+"✅ তোমার নাম Browser-এ Save হয়েছে।";
+
+}
+
+
+
+function loadName(){
+
+let name=localStorage.getItem("studentName");
+
+document.getElementById("saveResult").innerHTML=
+
+"👋 Saved Name : <b>"+name+"</b>";
+
+}
+
+
+
+function storageQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("storageQuizResult").innerHTML=
+
+"✅ সঠিক! LocalStorage Browser-এ Data সংরক্ষণ করে।";
+
+}else{
+
+document.getElementById("storageQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 18 ===== -->
+<!-- ========================= -->
+<!-- Part 19 : অধ্যায় ১০৫-১১০ -->
+<!-- এই অংশটি Part 18-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১০৫ : setTimeout()</h2>
+
+<p>
+
+<b>setTimeout()</b> একটি নির্দিষ্ট সময় পরে মাত্র একবার কোনো কাজ চালায়।
+
+</p>
+
+<div class="note">
+
+🍜 বাস্তব উদাহরণ
+
+তুমি Maggi রান্না করলে ২ মিনিট পর Timer বাজে।
+
+এটাই setTimeout()।
+
+</div>
+
+<div class="code">
+
+setTimeout(function(){
+
+console.log("Hello!");
+
+},2000);
+
+</div>
+
+<button onclick="timeoutDemo()">
+
+Run setTimeout()
+
+</button>
+
+<div class="note" id="timeoutResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০৬
+
+setInterval()
+
+</h2>
+
+<p>
+
+<b>setInterval()</b> নির্দিষ্ট সময় পরপর বারবার একই কাজ চালায়।
+
+</p>
+
+<div class="note">
+
+🕒 বাস্তব উদাহরণ
+
+দেয়ালের ঘড়ি প্রতি সেকেন্ডে Tick Tick করে।
+
+এটাই setInterval()।
+
+</div>
+
+<div class="code">
+
+setInterval(function(){
+
+console.log("Tick");
+
+},1000);
+
+</div>
+
+<button onclick="intervalDemo()">
+
+Start Interval
+
+</button>
+
+<button onclick="stopInterval()">
+
+Stop Interval
+
+</button>
+
+<div class="code" id="intervalResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০৭
+
+try...catch
+
+</h2>
+
+<p>
+
+যদি কোনো Error হয়, তাহলে Program বন্ধ না হয়ে Error Handle করতে try...catch ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+try{
+
+console.log(x);
+
+}
+
+catch(error){
+
+console.log("Error হয়েছে");
+
+}
+
+</div>
+
+<button onclick="tryCatchDemo()">
+
+Run Example
+
+</button>
+
+<div class="note" id="tryResult">
+
+এখানে Result দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০৮
+
+throw
+
+</h2>
+
+<p>
+
+নিজে Error তৈরি করতে <b>throw</b> ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let age=12;
+
+if(age<18){
+
+throw "তুমি এখনও প্রাপ্তবয়স্ক নও";
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১০৯
+
+Mini Project
+
+Loading Simulation
+
+</h2>
+
+<p>
+
+Button চাপলে ৩ সেকেন্ড Loading দেখাবে, তারপর Success Message দেখাবে।
+
+</p>
+
+<button onclick="loadingDemo()">
+
+Start Loading
+
+</button>
+
+<div class="note" id="loadingResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১০
+
+Quiz
+
+</h2>
+
+<p>
+
+একবার নির্দিষ্ট সময় পরে Code চালাতে কোন Function ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="timerQuiz(1)">
+
+setTimeout()
+
+</div>
+
+<div class="option" onclick="timerQuiz(2)">
+
+setInterval()
+
+</div>
+
+<div class="option" onclick="timerQuiz(3)">
+
+repeatCode()
+
+</div>
+
+<p id="timerQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+let intervalID=null;
+
+function timeoutDemo(){
+
+document.getElementById("timeoutResult").innerHTML="⏳ ২ সেকেন্ড অপেক্ষা করো...";
+
+setTimeout(function(){
+
+document.getElementById("timeoutResult").innerHTML="✅ ২ সেকেন্ড পরে Code চালু হয়েছে!";
+
+},2000);
+
+}
+
+
+
+function intervalDemo(){
+
+if(intervalID!==null) return;
+
+intervalID=setInterval(function(){
+
+document.getElementById("intervalResult").innerHTML=
+
+"🕒 "+new Date().toLocaleTimeString();
+
+},1000);
+
+}
+
+
+
+function stopInterval(){
+
+clearInterval(intervalID);
+
+intervalID=null;
+
+document.getElementById("intervalResult").innerHTML="⏹️ Interval বন্ধ হয়েছে।";
+
+}
+
+
+
+function tryCatchDemo(){
+
+try{
+
+console.log(studentName);
+
+}
+
+catch(error){
+
+document.getElementById("tryResult").innerHTML=
+
+"⚠️ Error ধরা হয়েছে: "+error.message;
+
+}
+
+}
+
+
+
+function loadingDemo(){
+
+document.getElementById("loadingResult").innerHTML="⏳ Loading...";
+
+setTimeout(function(){
+
+document.getElementById("loadingResult").innerHTML="✅ Loading Complete!";
+
+},3000);
+
+}
+
+
+
+function timerQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("timerQuizResult").innerHTML=
+
+"✅ সঠিক! setTimeout() একবার নির্দিষ্ট সময় পরে Code চালায়।";
+
+}else{
+
+document.getElementById("timerQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 19 ===== -->
+
+<!-- ========================= -->
+<!-- Part 20 : অধ্যায় ১১১-১১৬ -->
+<!-- এই অংশটি Part 19-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১১১ : Promise কী?</h2>
+
+<p>
+
+Promise হলো JavaScript-এর এমন একটি Object যা ভবিষ্যতে কোনো কাজ সফল (Resolve) বা ব্যর্থ (Reject) হবে কিনা তা জানায়।
+
+</p>
+
+<div class="note">
+
+🍕 বাস্তব উদাহরণ
+
+তুমি অনলাইনে Pizza Order করলে।
+
+✔️ Pizza এলে = Resolve
+
+❌ Pizza Cancel হলে = Reject
+
+Promise ঠিক এমনই কাজ করে।
+
+</div>
+
+<div class="code">
+
+let promise=new Promise(function(resolve,reject){
+
+resolve("কাজ সফল হয়েছে");
+
+});
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১২
+
+.then()
+
+</h2>
+
+<p>
+
+Promise সফল হলে <b>.then()</b> চালানো হয়।
+
+</p>
+
+<div class="code">
+
+promise.then(function(result){
+
+console.log(result);
+
+});
+
+</div>
+
+<button onclick="promiseSuccess()">
+
+Run Promise
+
+</button>
+
+<div class="note" id="promiseResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১৩
+
+.catch()
+
+</h2>
+
+<p>
+
+Promise ব্যর্থ হলে <b>.catch()</b> চালানো হয়।
+
+</p>
+
+<div class="code">
+
+promise.catch(function(error){
+
+console.log(error);
+
+});
+
+</div>
+
+<button onclick="promiseFail()">
+
+Run Reject
+
+</button>
+
+<div class="note" id="catchResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১৪
+
+async Function
+
+</h2>
+
+<p>
+
+async দিয়ে এমন Function তৈরি করা হয় যা Promise-এর সাথে সহজে কাজ করতে পারে।
+
+</p>
+
+<div class="code">
+
+async function hello(){
+
+return "হ্যালো";
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১৫
+
+await
+
+</h2>
+
+<p>
+
+await শুধু async Function-এর ভিতরে ব্যবহার করা যায়।
+
+এটি Promise শেষ হওয়া পর্যন্ত অপেক্ষা করে।
+
+</p>
+
+<div class="code">
+
+async function demo(){
+
+let result=await Promise.resolve("Success");
+
+console.log(result);
+
+}
+
+</div>
+
+<button onclick="asyncDemo()">
+
+Run Async
+
+</button>
+
+<div class="note" id="asyncResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১৬
+
+Promise Quiz
+
+</h2>
+
+<p>
+
+Promise সফল হলে কোন Method ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="promiseQuiz(1)">
+
+.then()
+
+</div>
+
+<div class="option" onclick="promiseQuiz(2)">
+
+.catch()
+
+</div>
+
+<div class="option" onclick="promiseQuiz(3)">
+
+.stop()
+
+</div>
+
+<p id="promiseQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function promiseSuccess(){
+
+new Promise(function(resolve){
+
+setTimeout(function(){
+
+resolve("🎉 Promise সফল হয়েছে!");
+
+},1500);
+
+})
+
+.then(function(result){
+
+document.getElementById("promiseResult").innerHTML=result;
+
+});
+
+}
+
+
+
+function promiseFail(){
+
+new Promise(function(resolve,reject){
+
+setTimeout(function(){
+
+reject("❌ Promise ব্যর্থ হয়েছে!");
+
+},1500);
+
+})
+
+.catch(function(error){
+
+document.getElementById("catchResult").innerHTML=error;
+
+});
+
+}
+
+
+
+async function asyncDemo(){
+
+let result=await Promise.resolve("✅ async/await সফলভাবে কাজ করেছে!");
+
+document.getElementById("asyncResult").innerHTML=result;
+
+}
+
+
+
+function promiseQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("promiseQuizResult").innerHTML=
+
+"✅ একদম ঠিক! Promise সফল হলে .then() ব্যবহার করা হয়।";
+
+}else{
+
+document.getElementById("promiseQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 20 ===== -->
+
+<!-- ========================= -->
+<!-- Part 21 : অধ্যায় ১১৭-১২২ -->
+<!-- এই অংশটি Part 20-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১১৭ : API কী?</h2>
+
+<p>
+
+API এর পূর্ণরূপ <b>Application Programming Interface</b>।
+
+সহজ ভাষায়, API হলো দুটি Software-এর মধ্যে যোগাযোগ করার একটি মাধ্যম।
+
+</p>
+
+<div class="note">
+
+🍔 বাস্তব উদাহরণ
+
+তুমি একটি Restaurant-এ গেলে।
+
+তুমি Waiter-কে Order দিলে।
+
+Waiter Kitchen-এ Order পৌঁছে দিল।
+
+Kitchen খাবার বানিয়ে আবার Waiter-এর মাধ্যমে তোমার কাছে পাঠাল।
+
+এখানে—
+
+👨 তুমি = User
+
+🧑‍🍳 Kitchen = Server
+
+📝 Waiter = API
+
+</div>
+
+<div class="code">
+
+Client → API → Server
+
+Server → API → Client
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১৮
+
+Fetch API
+
+</h2>
+
+<p>
+
+আধুনিক JavaScript-এ Server থেকে Data আনার জন্য Fetch API ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+fetch(url)
+
+.then(res=>res.json())
+
+.then(data=>{
+
+console.log(data);
+
+});
+
+</div>
+
+<div class="note">
+
+বর্তমানে AJAX-এর পরিবর্তে Fetch সবচেয়ে বেশি ব্যবহার করা হয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১১৯
+
+GET Request
+
+</h2>
+
+<p>
+
+GET Request দিয়ে Server থেকে Data নেওয়া হয়।
+
+</p>
+
+<div class="code">
+
+fetch("https://jsonplaceholder.typicode.com/users/1")
+
+.then(res=>res.json())
+
+.then(data=>console.log(data));
+
+</div>
+
+<button onclick="fetchUser()">
+
+Demo User Load
+
+</button>
+
+<div class="note" id="fetchResult">
+
+এখানে User Data দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২০
+
+POST Request
+
+</h2>
+
+<p>
+
+POST Request দিয়ে Server-এ নতুন Data পাঠানো হয়।
+
+</p>
+
+<div class="code">
+
+fetch(url,{
+
+method:"POST",
+
+headers:{
+
+"Content-Type":"application/json"
+
+},
+
+body:JSON.stringify({
+
+name:"Ali"
+
+})
+
+});
+
+</div>
+
+<div class="note">
+
+বাস্তব উদাহরণ:
+
+✔️ Registration Form
+
+✔️ Login
+
+✔️ Comment করা
+
+✔️ Facebook Post
+
+সব POST Request ব্যবহার করে।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২১
+
+Mini Project
+
+Random User Loader
+
+</h2>
+
+<p>
+
+নিচের Button-এ Click করলে Demo User দেখাবে।
+
+</p>
+
+<button onclick="randomUser()">
+
+Load User
+
+</button>
+
+<div class="code" id="userResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২২
+
+Quiz
+
+</h2>
+
+<p>
+
+Server থেকে Data আনার জন্য কোন Method ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="apiQuiz(1)">
+
+fetch()
+
+</div>
+
+<div class="option" onclick="apiQuiz(2)">
+
+print()
+
+</div>
+
+<div class="option" onclick="apiQuiz(3)">
+
+input()
+
+</div>
+
+<p id="apiQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+async function fetchUser(){
+
+document.getElementById("fetchResult").innerHTML="⏳ Loading...";
+
+try{
+
+const res=await fetch("https://jsonplaceholder.typicode.com/users/1");
+
+const user=await res.json();
+
+document.getElementById("fetchResult").innerHTML=
+
+"👤 <b>"+user.name+"</b><br>"+
+
+"📧 "+user.email+"<br>"+
+
+"🌐 "+user.website;
+
+}
+
+catch(error){
+
+document.getElementById("fetchResult").innerHTML=
+
+"❌ Internet সংযোগ নেই অথবা API Error হয়েছে।";
+
+}
+
+}
+
+
+
+async function randomUser(){
+
+document.getElementById("userResult").innerHTML="⏳ Loading User...";
+
+try{
+
+const res=await fetch("https://randomuser.me/api/");
+
+const data=await res.json();
+
+const user=data.results[0];
+
+document.getElementById("userResult").innerHTML=
+
+"👤 <b>"+user.name.first+" "+user.name.last+"</b><br>"+
+
+"📧 "+user.email+"<br>"+
+
+"🌍 "+user.location.country;
+
+}
+
+catch(error){
+
+document.getElementById("userResult").innerHTML=
+
+"❌ User Load করা যায়নি।";
+
+}
+
+}
+
+
+
+function apiQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("apiQuizResult").innerHTML=
+
+"✅ একদম সঠিক! fetch() দিয়ে Server থেকে Data আনা হয়।";
+
+}else{
+
+document.getElementById("apiQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 21 ===== -->
+
+<!-- ========================= -->
+<!-- Part 22 : অধ্যায় ১২৩-১২৮ -->
+<!-- এই অংশটি Part 21-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১২৩ : ES6 কী?</h2>
+
+<p>
+
+ES6 (ECMAScript 2015) হলো JavaScript-এর একটি বড় আপডেট।
+
+বর্তমান সময়ে প্রায় সব Modern JavaScript ES6-এর উপর ভিত্তি করে লেখা হয়।
+
+</p>
+
+<div class="note">
+
+🚀 ES6 আমাদের Coding অনেক ছোট, সুন্দর এবং Professional করে।
+
+React, Vue, Angular, Node.js—সব জায়গায় ES6 ব্যবহার করা হয়।
+
+</div>
+
+<div class="code">
+
+// পুরোনো JavaScript
+
+var name="Ali";
+
+// ES6
+
+let name="Ali";
+
+const country="Bangladesh";
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২৪
+
+Destructuring
+
+</h2>
+
+<p>
+
+Object অথবা Array থেকে খুব সহজে Data বের করার পদ্ধতিকে Destructuring বলে।
+
+</p>
+
+<div class="code">
+
+const student={
+
+name:"Ali",
+
+age:20,
+
+city:"Dhaka"
+
+};
+
+const {name,age}=student;
+
+console.log(name);
+
+console.log(age);
+
+</div>
+
+<div class="note">
+
+আগে অনেক Code লিখতে হতো।
+
+Destructuring দিয়ে এক লাইনে কাজ করা যায়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২৫
+
+Spread Operator (...)
+
+</h2>
+
+<p>
+
+Spread Operator (...) দিয়ে Array বা Object-এর সব Data ছড়িয়ে (Copy) দেওয়া যায়।
+
+</p>
+
+<div class="code">
+
+const a=[1,2,3];
+
+const b=[...a,4,5];
+
+console.log(b);
+
+</div>
+
+<button onclick="spreadDemo()">
+
+Run Spread
+
+</button>
+
+<div class="code" id="spreadResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২৬
+
+Rest Operator (...)</h2>
+
+<p>
+
+Rest Operator অনেকগুলো Value একত্রে একটি Array-তে নিয়ে আসে।
+
+</p>
+
+<div class="code">
+
+function total(...numbers){
+
+console.log(numbers);
+
+}
+
+total(10,20,30,40);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২৭
+
+Default Parameter
+
+</h2>
+
+<p>
+
+Function Call করার সময় যদি কোনো Value না পাঠানো হয়,
+
+তাহলে Default Value ব্যবহার করা যায়।
+
+</p>
+
+<div class="code">
+
+function welcome(name="Guest"){
+
+return "স্বাগতম "+name;
+
+}
+
+console.log(welcome());
+
+console.log(welcome("Ali"));
+
+</div>
+
+<button onclick="defaultDemo()">
+
+Run Example
+
+</button>
+
+<div class="note" id="defaultResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১২৮
+
+ES6 Quiz
+
+</h2>
+
+<p>
+
+Array Copy করার সবচেয়ে জনপ্রিয় Operator কোনটি?
+
+</p>
+
+<div class="option" onclick="es6Quiz(1)">
+
+...
+
+</div>
+
+<div class="option" onclick="es6Quiz(2)">
+
+===
+
+</div>
+
+<div class="option" onclick="es6Quiz(3)">
+
+++
+
+</div>
+
+<p id="es6QuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function spreadDemo(){
+
+const fruits=["🥭 আম","🍎 আপেল"];
+
+const all=[...fruits,"🍌 কলা","🍇 আঙুর"];
+
+document.getElementById("spreadResult").innerHTML=
+
+all.join("<br>");
+
+}
+
+
+
+function defaultDemo(){
+
+function welcome(name="Guest"){
+
+return "👋 স্বাগতম, "+name;
+
+}
+
+document.getElementById("defaultResult").innerHTML=
+
+welcome()+"<br>"+welcome("Ali");
+
+}
+
+
+
+function es6Quiz(answer){
+
+if(answer===1){
+
+document.getElementById("es6QuizResult").innerHTML=
+
+"✅ সঠিক! Spread Operator (...) দিয়ে Array বা Object Copy করা যায়।";
+
+}else{
+
+document.getElementById("es6QuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 22 ===== -->
+
+<!-- ========================= -->
+<!-- Part 23 : অধ্যায় ১২৯-১৩৪ -->
+<!-- এই অংশটি Part 22-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১২৯ : Class কী?</h2>
+
+<p>
+
+ES6-এ <b>Class</b> হলো একই ধরনের অনেক Object তৈরি করার একটি সুন্দর Blueprint।
+
+</p>
+
+<div class="note">
+
+🏠 বাস্তব উদাহরণ
+
+ধরো একজন Engineer একটি বাড়ির Design (Blueprint) তৈরি করলো।
+
+সেই একই Blueprint ব্যবহার করে ১০০টি বাড়ি বানানো সম্ভব।
+
+Class-ও ঠিক একইভাবে অনেক Object তৈরির Blueprint।
+
+</div>
+
+<div class="code">
+
+class Student{
+
+constructor(name,age){
+
+this.name=name;
+
+this.age=age;
+
+}
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩০
+
+Constructor
+
+</h2>
+
+<p>
+
+constructor() হলো Class-এর বিশেষ Function।
+
+নতুন Object তৈরি হওয়ার সাথে সাথে এটি স্বয়ংক্রিয়ভাবে চলে।
+
+</p>
+
+<div class="code">
+
+class Car{
+
+constructor(brand){
+
+this.brand=brand;
+
+}
+
+}
+
+const car=new Car("Toyota");
+
+console.log(car.brand);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩১
+
+Method
+
+</h2>
+
+<p>
+
+Class-এর ভিতরের Function-কে Method বলা হয়।
+
+</p>
+
+<div class="code">
+
+class Person{
+
+constructor(name){
+
+this.name=name;
+
+}
+
+sayHello(){
+
+return "হ্যালো "+this.name;
+
+}
+
+}
+
+</div>
+
+<button onclick="classDemo()">
+
+Run Class
+
+</button>
+
+<div class="note" id="classResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩২
+
+Inheritance
+
+</h2>
+
+<p>
+
+Inheritance-এর মাধ্যমে একটি Class অন্য Class-এর বৈশিষ্ট্য ব্যবহার করতে পারে।
+
+</p>
+
+<div class="code">
+
+class Animal{
+
+sound(){
+
+return "Sound";
+
+}
+
+}
+
+class Cat extends Animal{
+
+}
+
+</div>
+
+<div class="note">
+
+🐱 Cat
+
+↓
+
+Animal-এর সব বৈশিষ্ট্য পাবে।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩৩
+
+super()
+
+</h2>
+
+<p>
+
+Child Class থেকে Parent Class-এর Constructor চালাতে super() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+class Animal{
+
+constructor(name){
+
+this.name=name;
+
+}
+
+}
+
+class Dog extends Animal{
+
+constructor(name){
+
+super(name);
+
+}
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩৪
+
+OOP Quiz
+
+</h2>
+
+<p>
+
+নতুন Object তৈরি করতে কোন Keyword ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="oopQuiz(1)">
+
+new
+
+</div>
+
+<div class="option" onclick="oopQuiz(2)">
+
+create
+
+</div>
+
+<div class="option" onclick="oopQuiz(3)">
+
+make
+
+</div>
+
+<p id="oopQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function classDemo(){
+
+class Student{
+
+constructor(name,course){
+
+this.name=name;
+
+this.course=course;
+
+}
+
+introduce(){
+
+return `👋 আমার নাম ${this.name}<br>📚 আমি ${this.course} শিখছি।`;
+
+}
+
+}
+
+const student=new Student("Ali","JavaScript");
+
+document.getElementById("classResult").innerHTML=
+
+student.introduce();
+
+}
+
+
+
+function oopQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("oopQuizResult").innerHTML=
+
+"✅ একদম ঠিক! <b>new</b> Keyword দিয়ে নতুন Object তৈরি করা হয়।";
+
+}else{
+
+document.getElementById("oopQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 23 ===== -->
+
+<!-- ========================= -->
+<!-- Part 24 : অধ্যায় ১৩৫-১৪০ -->
+<!-- এই অংশটি Part 23-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৩৫ : Regular Expression (Regex)</h2>
+
+<p>
+
+Regular Expression বা <b>Regex</b> হলো একটি বিশেষ Pattern যা দিয়ে কোনো Text খোঁজা, মিলানো (Match করা), পরিবর্তন করা বা যাচাই (Validation) করা যায়।
+
+</p>
+
+<div class="note">
+
+🎯 বাস্তব উদাহরণ
+
+ধরো একজন Security Guard শুধু যাদের ID Card আছে তাদেরই ভিতরে ঢুকতে দেবে।
+
+Regex-ও ঠিক একইভাবে নিয়ম (Pattern) অনুযায়ী Text পরীক্ষা করে।
+
+</div>
+
+<div class="code">
+
+const text="JavaScript";
+
+const result=/Java/.test(text);
+
+console.log(result);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩৬
+
+test()
+
+</h2>
+
+<p>
+
+<b>test()</b> Method কোনো Pattern মিলেছে কিনা তা <b>true</b> অথবা <b>false</b> আকারে জানায়।
+
+</p>
+
+<div class="code">
+
+const email="student@gmail.com";
+
+const ok=/@/.test(email);
+
+console.log(ok);
+
+</div>
+
+<input id="emailInput"
+type="text"
+placeholder="তোমার Email লিখো">
+
+<br><br>
+
+<button onclick="checkEmail()">
+
+Email Check
+
+</button>
+
+<div class="note" id="emailResult">
+
+Result এখানে দেখাবে...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩৭
+
+match()
+
+</h2>
+
+<p>
+
+<b>match()</b> String-এর ভিতর থেকে Pattern খুঁজে বের করে।
+
+</p>
+
+<div class="code">
+
+const text="আমি JavaScript শিখছি";
+
+console.log(text.match(/JavaScript/));
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩৮
+
+replace() + Regex
+
+</h2>
+
+<p>
+
+Regex ব্যবহার করে একসাথে অনেকগুলো লেখা পরিবর্তন করা যায়।
+
+</p>
+
+<div class="code">
+
+const text="cat cat cat";
+
+const result=text.replace(/cat/g,"dog");
+
+console.log(result);
+
+</div>
+
+<div class="note">
+
+/g = Global
+
+অর্থাৎ সবগুলো Match পরিবর্তন করবে।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৩৯
+
+Password Validation
+
+</h2>
+
+<p>
+
+নিচে Password লিখে দেখো এটি কমপক্ষে ৮ অক্ষরের কিনা।
+
+</p>
+
+<input
+id="passwordInput"
+type="password"
+placeholder="Password লিখো">
+
+<br><br>
+
+<button onclick="checkPassword()">
+
+Check Password
+
+</button>
+
+<div class="code" id="passwordResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪০
+
+Regex Quiz
+
+</h2>
+
+<p>
+
+Regex Pattern পরীক্ষা করার জন্য কোন Method সবচেয়ে বেশি ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="regexQuiz(1)">
+
+test()
+
+</div>
+
+<div class="option" onclick="regexQuiz(2)">
+
+push()
+
+</div>
+
+<div class="option" onclick="regexQuiz(3)">
+
+shift()
+
+</div>
+
+<p id="regexQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function checkEmail(){
+
+let email=document.getElementById("emailInput").value.trim();
+
+let pattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+if(pattern.test(email)){
+
+document.getElementById("emailResult").innerHTML=
+
+"✅ Email Format সঠিক।";
+
+}else{
+
+document.getElementById("emailResult").innerHTML=
+
+"❌ সঠিক Email লিখো।";
+
+}
+
+}
+
+
+
+function checkPassword(){
+
+let password=document.getElementById("passwordInput").value;
+
+if(password.length>=8){
+
+document.getElementById("passwordResult").innerHTML=
+
+"✅ শক্তিশালী Password (কমপক্ষে ৮ অক্ষর)।";
+
+}else{
+
+document.getElementById("passwordResult").innerHTML=
+
+"❌ Password কমপক্ষে ৮ অক্ষরের হতে হবে।";
+
+}
+
+}
+
+
+
+function regexQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("regexQuizResult").innerHTML=
+
+"✅ সঠিক! Regex পরীক্ষা করতে test() Method ব্যবহার করা হয়।";
+
+}else{
+
+document.getElementById("regexQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 24 ===== -->
+
+<!-- ========================= -->
+<!-- Part 25 : অধ্যায় ১৪১-১৪৬ -->
+<!-- এই অংশটি Part 24-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৪১ : Browser Events</h2>
+
+<p>
+
+Browser-এ User যখন কোনো কাজ করে, তখন তাকে <b>Event</b> বলা হয়।
+
+JavaScript এই Event শুনে কাজ করতে পারে।
+
+</p>
+
+<div class="note">
+
+🎮 বাস্তব উদাহরণ
+
+Game খেলার সময়...
+
+🖱️ Mouse Click
+
+⌨️ Keyboard Press
+
+📱 Screen Touch
+
+সবই Event।
+
+</div>
+
+<div class="grid">
+
+<div class="card">click</div>
+<div class="card">dblclick</div>
+<div class="card">mouseover</div>
+<div class="card">mouseout</div>
+<div class="card">keydown</div>
+<div class="card">keyup</div>
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪২
+
+Keyboard Event
+
+</h2>
+
+<p>
+
+Keyboard-এর কোনো Key চাপলে <b>keydown</b> Event চালু হয়।
+
+</p>
+
+<input
+id="keyboardInput"
+type="text"
+placeholder="এখানে টাইপ করো">
+
+<div class="note" id="keyboardResult">
+
+Typing শুরু করো...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪৩
+
+Mouse Event
+
+</h2>
+
+<p>
+
+Mouse দিয়ে বিভিন্ন ধরনের Event তৈরি করা যায়।
+
+</p>
+
+<div id="mouseBox"
+
+style="
+
+padding:30px;
+
+margin-top:20px;
+
+background:#f4f4f4;
+
+border-radius:20px;
+
+text-align:center;
+
+font-size:22px;
+
+transition:.3s;
+
+">
+
+🖱️ আমার উপর Mouse নিয়ে আসো
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪৪
+
+Form Validation
+
+</h2>
+
+<p>
+
+User সঠিক তথ্য লিখেছে কিনা তা যাচাই করাকে Form Validation বলে।
+
+</p>
+
+<input
+id="username"
+type="text"
+placeholder="Username">
+
+<br><br>
+
+<input
+id="userpassword"
+type="password"
+placeholder="Password">
+
+<br><br>
+
+<button onclick="validateForm()">
+
+Login
+
+</button>
+
+<div class="note" id="loginResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪৫
+
+Mini Project
+
+Live Character Counter
+
+</h2>
+
+<p>
+
+Typing করলে Live Character Count দেখাবে।
+
+</p>
+
+<textarea
+
+id="liveText"
+
+placeholder="এখানে লিখো..."
+
+rows="5"
+
+style="width:100%;border-radius:15px;padding:15px;">
+
+</textarea>
+
+<div class="code" id="charCount">
+
+Character : 0
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪৬
+
+Quiz
+
+</h2>
+
+<p>
+
+Keyboard Button চাপলে কোন Event চলে?
+
+</p>
+
+<div class="option" onclick="eventQuiz(1)">
+
+keydown
+
+</div>
+
+<div class="option" onclick="eventQuiz(2)">
+
+mouseover
+
+</div>
+
+<div class="option" onclick="eventQuiz(3)">
+
+resize
+
+</div>
+
+<p id="eventQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+/* Keyboard Event */
+
+document.getElementById("keyboardInput")
+
+.addEventListener("keydown",function(event){
+
+document.getElementById("keyboardResult").innerHTML=
+
+"⌨️ তুমি '"+event.key+"' চাপলে।";
+
+});
+
+
+
+/* Mouse Event */
+
+const mouseBox=document.getElementById("mouseBox");
+
+mouseBox.addEventListener("mouseover",function(){
+
+mouseBox.style.background="#007aff";
+
+mouseBox.style.color="white";
+
+mouseBox.innerHTML="🎉 Mouse এসেছে!";
+
+});
+
+mouseBox.addEventListener("mouseout",function(){
+
+mouseBox.style.background="#f4f4f4";
+
+mouseBox.style.color="#222";
+
+mouseBox.innerHTML="🖱️ আবার Mouse নিয়ে আসো";
+
+});
+
+
+
+/* Login Validation */
+
+function validateForm(){
+
+let username=document.getElementById("username").value.trim();
+
+let password=document.getElementById("userpassword").value;
+
+if(username===""||password===""){
+
+document.getElementById("loginResult").innerHTML=
+
+"❌ সব তথ্য পূরণ করো।";
+
+return;
+
+}
+
+if(password.length<6){
+
+document.getElementById("loginResult").innerHTML=
+
+"⚠️ Password কমপক্ষে ৬ অক্ষরের হতে হবে।";
+
+return;
+
+}
+
+document.getElementById("loginResult").innerHTML=
+
+"✅ Login Validation সফল হয়েছে!";
+
+}
+
+
+
+/* Live Character Counter */
+
+document.getElementById("liveText")
+
+.addEventListener("input",function(){
+
+document.getElementById("charCount").innerHTML=
+
+"Character : "+this.value.length;
+
+});
+
+
+
+/* Quiz */
+
+function eventQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("eventQuizResult").innerHTML=
+
+"✅ একদম ঠিক! Keyboard চাপলে keydown Event চলে।";
+
+}else{
+
+document.getElementById("eventQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 25 ===== -->
+
+<!-- ========================= -->
+<!-- Part 26 : অধ্যায় ১৪৭-১৫২ -->
+<!-- এই অংশটি Part 25-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৪৭ : BOM (Browser Object Model)</h2>
+
+<p>
+
+DOM দিয়ে HTML নিয়ন্ত্রণ করা যায়।
+
+আর <b>BOM (Browser Object Model)</b> দিয়ে পুরো Browser নিয়ন্ত্রণ করা যায়।
+
+</p>
+
+<div class="note">
+
+🧠 সহজে মনে রাখো
+
+DOM = Web Page-এর ভিতরের জিনিস
+
+BOM = Browser-এর জিনিস
+
+</div>
+
+<div class="grid">
+
+<div class="card">window</div>
+<div class="card">location</div>
+<div class="card">history</div>
+<div class="card">navigator</div>
+<div class="card">screen</div>
+<div class="card">alert()</div>
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪৮
+
+window Object
+
+</h2>
+
+<p>
+
+JavaScript-এর সবচেয়ে বড় Object হলো <b>window</b>।
+
+Browser-এর প্রায় সবকিছুই এর ভিতরে থাকে।
+
+</p>
+
+<div class="code">
+
+console.log(window);
+
+console.log(window.innerWidth);
+
+console.log(window.innerHeight);
+
+</div>
+
+<button onclick="showWindowInfo()">
+
+Browser Info
+
+</button>
+
+<div class="note" id="windowInfo">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৪৯
+
+location Object
+
+</h2>
+
+<p>
+
+বর্তমান Website-এর Address বা URL জানার জন্য location ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+console.log(location.href);
+
+console.log(location.hostname);
+
+</div>
+
+<button onclick="showLocationInfo()">
+
+Show URL
+
+</button>
+
+<div class="code" id="locationInfo">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫০
+
+navigator Object
+
+</h2>
+
+<p>
+
+User কোন Browser এবং কোন Operating System ব্যবহার করছে তা জানা যায়।
+
+</p>
+
+<div class="code">
+
+console.log(navigator.userAgent);
+
+console.log(navigator.language);
+
+</div>
+
+<button onclick="showNavigator()">
+
+Browser Details
+
+</button>
+
+<div class="note" id="navigatorInfo">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫১
+
+Mini Project
+
+Device Information
+
+</h2>
+
+<p>
+
+Button-এ Click করলে Browser-এর কিছু তথ্য দেখাবে।
+
+</p>
+
+<button onclick="deviceInfo()">
+
+Load Device Info
+
+</button>
+
+<div class="code" id="deviceResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫২
+
+Quiz
+
+</h2>
+
+<p>
+
+বর্তমান Website-এর URL পাওয়ার জন্য কোন Object ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="bomQuiz(1)">
+
+location
+
+</div>
+
+<div class="option" onclick="bomQuiz(2)">
+
+Math
+
+</div>
+
+<div class="option" onclick="bomQuiz(3)">
+
+Array
+
+</div>
+
+<p id="bomQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function showWindowInfo(){
+
+document.getElementById("windowInfo").innerHTML=
+
+"🖥️ Width : "+window.innerWidth+
+
+"<br>📏 Height : "+window.innerHeight;
+
+}
+
+
+
+function showLocationInfo(){
+
+document.getElementById("locationInfo").innerHTML=
+
+"🌐 URL : "+location.href+
+
+"<br><br>🏠 Host : "+location.hostname;
+
+}
+
+
+
+function showNavigator(){
+
+document.getElementById("navigatorInfo").innerHTML=
+
+"🌍 Language : "+navigator.language+
+
+"<br><br>🖥️ Platform : "+navigator.platform;
+
+}
+
+
+
+function deviceInfo(){
+
+document.getElementById("deviceResult").innerHTML=
+
+"📱 Browser : "+navigator.userAgent+
+
+"<br><br>🌍 Language : "+navigator.language+
+
+"<br><br>📏 Screen : "+screen.width+" × "+screen.height;
+
+}
+
+
+
+function bomQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("bomQuizResult").innerHTML=
+
+"✅ সঠিক! location Object দিয়ে বর্তমান Website-এর URL পাওয়া যায়।";
+
+}else{
+
+document.getElementById("bomQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 26 ===== -->
+<!-- ========================= -->
+<!-- Part 27 : অধ্যায় ১৫৩-১৫৮ -->
+<!-- এই অংশটি Part 26-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৫৩ : Error কী?</h2>
+
+<p>
+
+Programming-এ ভুল বা সমস্যা হলে তাকে <b>Error</b> বলা হয়।
+
+একজন ভালো Programmer Error-কে ভয় পায় না, বরং Error পড়ে সমস্যার কারণ খুঁজে বের করে।
+
+</p>
+
+<div class="note">
+
+😄 মজার উদাহরণ
+
+মা বললো:
+"ফ্রিজ থেকে ডিম নিয়ে আয়।"
+
+তুমি যদি ফ্রিজ খুলে দেখো ডিমই নেই!
+
+➡️ এটাও এক ধরনের Error. 😂
+
+</div>
+
+<div class="grid">
+
+<div class="card">Syntax Error</div>
+<div class="card">Reference Error</div>
+<div class="card">Type Error</div>
+<div class="card">Range Error</div>
+<div class="card">URI Error</div>
+<div class="card">Logic Error</div>
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫৪
+
+Syntax Error
+
+</h2>
+
+<p>
+
+Code লেখার নিয়ম ভাঙলে Syntax Error হয়।
+
+</p>
+
+<div class="code">
+
+// ❌ ভুল
+
+if(true{
+
+console.log("Hello");
+
+}
+
+// ✅ সঠিক
+
+if(true){
+
+console.log("Hello");
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫৫
+
+Reference Error
+
+</h2>
+
+<p>
+
+যে Variable নেই সেটি ব্যবহার করলে Reference Error হয়।
+
+</p>
+
+<div class="code">
+
+console.log(studentName);
+
+// studentName তৈরি করা হয়নি।
+
+</div>
+
+<button onclick="referenceDemo()">
+
+Run Demo
+
+</button>
+
+<div class="note" id="referenceResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫৬
+
+Type Error
+
+</h2>
+
+<p>
+
+ভুল ধরনের Data-এর উপর ভুল কাজ করলে Type Error হয়।
+
+</p>
+
+<div class="code">
+
+let number=100;
+
+number.toUpperCase();
+
+</div>
+
+<div class="note">
+
+সংখ্যার উপর toUpperCase() চলে না।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫৭
+
+Debugging Tips
+
+</h2>
+
+<p>
+
+একজন Professional Developer কীভাবে Error ঠিক করে?
+
+</p>
+
+<div class="grid">
+
+<div class="card">✅ Console দেখো</div>
+
+<div class="card">✅ Error Message পড়ো</div>
+
+<div class="card">✅ ছোট ছোট অংশে Test করো</div>
+
+<div class="card">✅ console.log() ব্যবহার করো</div>
+
+<div class="card">✅ Google / MDN দেখো</div>
+
+<div class="card">✅ ধৈর্য রাখো 😊</div>
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৫৮
+
+Quiz
+
+</h2>
+
+<p>
+
+যে Variable তৈরি করা হয়নি সেটি ব্যবহার করলে কোন Error হয়?
+
+</p>
+
+<div class="option" onclick="errorQuiz(1)">
+
+Reference Error
+
+</div>
+
+<div class="option" onclick="errorQuiz(2)">
+
+Syntax Error
+
+</div>
+
+<div class="option" onclick="errorQuiz(3)">
+
+Math Error
+
+</div>
+
+<p id="errorQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function referenceDemo(){
+
+try{
+
+console.log(studentName);
+
+}
+
+catch(error){
+
+document.getElementById("referenceResult").innerHTML=
+
+"⚠️ "+error.name+"<br><br>"+error.message;
+
+}
+
+}
+
+
+
+function errorQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("errorQuizResult").innerHTML=
+
+"✅ একদম ঠিক! Variable না থাকলে ReferenceError হয়।";
+
+}else{
+
+document.getElementById("errorQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 27 ===== -->
+<!-- ========================= -->
+<!-- Part 28 : অধ্যায় ১৫৯-১৬৪ -->
+<!-- এই অংশটি Part 27-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৫৯ : JavaScript Modules</h2>
+
+<p>
+
+যখন Project অনেক বড় হয়ে যায়, তখন সব Code একটি File-এ রাখা কঠিন হয়ে যায়।
+
+তাই Code-কে ছোট ছোট File-এ ভাগ করা হয়। এগুলোকে <b>Module</b> বলা হয়।
+
+</p>
+
+<div class="note">
+
+🏫 বাস্তব উদাহরণ
+
+একটি Library-তে সব বই একসাথে রাখা হয় না।
+
+গণিত, বিজ্ঞান, ইতিহাস—আলাদা আলাদা Section থাকে।
+
+Module-ও ঠিক এমনভাবেই Code-কে ভাগ করে রাখে।
+
+</div>
+
+<div class="code">
+
+// math.js
+
+export const pi = 3.1416;
+
+// app.js
+
+import { pi } from "./math.js";
+
+console.log(pi);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬০
+
+export
+
+</h2>
+
+<p>
+
+<b>export</b> দিয়ে একটি File-এর Variable, Function বা Class অন্য File-এ ব্যবহার করার জন্য উন্মুক্ত করা হয়।
+
+</p>
+
+<div class="code">
+
+export function hello(){
+
+return "হ্যালো JavaScript";
+
+}
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬১
+
+import
+
+</h2>
+
+<p>
+
+<b>import</b> দিয়ে অন্য Module থেকে Function, Variable বা Class নিয়ে আসা হয়।
+
+</p>
+
+<div class="code">
+
+import { hello } from "./app.js";
+
+console.log(hello());
+
+</div>
+
+<div class="note">
+
+⚠️ Module ব্যবহার করতে HTML-এ লিখতে হয়:
+
+&lt;script type="module"&gt;
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬২
+
+Strict Mode
+
+</h2>
+
+<p>
+
+Strict Mode JavaScript-কে আরও নিরাপদভাবে Code চালাতে সাহায্য করে।
+
+</p>
+
+<div class="code">
+
+"use strict";
+
+let name="Ali";
+
+</div>
+
+<div class="note">
+
+Strict Mode অনেক সাধারণ ভুল আগেই ধরে ফেলে।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬৩
+
+Mini Project
+
+Student Module Concept
+
+</h2>
+
+<p>
+
+বাস্তবে এই Project-এ Module ব্যবহার করা সম্ভব নয়, কারণ সব Code একটি HTML File-এ আছে।
+
+তবে ধারণাটি বোঝার জন্য নিচের Demo দেখো।
+
+</p>
+
+<button onclick="moduleDemo()">
+
+Run Demo
+
+</button>
+
+<div class="code" id="moduleResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬৪
+
+Quiz
+
+</h2>
+
+<p>
+
+অন্য File থেকে Code নিয়ে আসতে কোন Keyword ব্যবহার করা হয়?
+
+</p>
+
+<div class="option" onclick="moduleQuiz(1)">
+
+import
+
+</div>
+
+<div class="option" onclick="moduleQuiz(2)">
+
+print
+
+</div>
+
+<div class="option" onclick="moduleQuiz(3)">
+
+show
+
+</div>
+
+<p id="moduleQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function moduleDemo(){
+
+const student={
+
+name:"Ali",
+
+course:"JavaScript Master Course",
+
+level:"Beginner"
+
+};
+
+document.getElementById("moduleResult").innerHTML=
+
+"👨‍🎓 "+student.name+
+
+"<br>📘 "+student.course+
+
+"<br>⭐ "+student.level+
+
+"<br><br>💡 বাস্তবে এই Object অন্য Module থেকেও Import করা যেতে পারে।";
+
+}
+
+
+
+function moduleQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("moduleQuizResult").innerHTML=
+
+"✅ সঠিক! অন্য File থেকে Code আনতে <b>import</b> ব্যবহার করা হয়।";
+
+}else{
+
+document.getElementById("moduleQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 28 ===== -->
+
+<!-- ========================= -->
+<!-- Part 29 : অধ্যায় ১৬৫-১৭০ -->
+<!-- এই অংশটি Part 28-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৬৫ : Recursion (নিজেকেই আবার ডাকা)</h2>
+
+<p>
+
+<b>Recursion</b> হলো এমন একটি Function যা নিজের ভিতর থেকেই নিজেকে আবার Call করে।
+
+প্রথমে বিষয়টি কঠিন মনে হতে পারে, কিন্তু একবার বুঝে গেলে এটি অনেক শক্তিশালী Technique।
+
+</p>
+
+<div class="note">
+
+🪞 মজার উদাহরণ
+
+দুটি আয়না একে অপরের সামনে রাখলে একই ছবি বারবার দেখা যায়।
+
+Recursion-ও ঠিক তেমন—Function নিজেকেই বারবার ডাকে, তবে একটি <b>Stopping Condition</b> থাকতে হবে।
+
+</div>
+
+<div class="code">
+
+function count(n){
+
+if(n===0){
+
+return;
+
+}
+
+console.log(n);
+
+count(n-1);
+
+}
+
+count(5);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬৬
+
+Call Stack
+
+</h2>
+
+<p>
+
+JavaScript Function-গুলো একটি Stack-এর মতো কাজ করে।
+
+যে Function সর্বশেষ Call হয়, সেটিই আগে শেষ হয়।
+
+এটিকে <b>LIFO (Last In, First Out)</b> বলা হয়।
+
+</p>
+
+<div class="note">
+
+📚 বই একটার উপর আরেকটা রাখার মতো।
+
+শেষে রাখা বইটাই আগে বের হয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬৭
+
+Closures
+
+</h2>
+
+<p>
+
+Closure হলো এমন একটি ক্ষমতা যেখানে একটি Inner Function তার Outer Function-এর Variable মনে রাখতে পারে, এমনকি Outer Function শেষ হয়ে গেলেও।
+
+</p>
+
+<div class="code">
+
+function outer(){
+
+let name="Ali";
+
+function inner(){
+
+return name;
+
+}
+
+return inner;
+
+}
+
+const demo=outer();
+
+console.log(demo());
+
+</div>
+
+<button onclick="closureDemo()">
+
+Closure Demo
+
+</button>
+
+<div class="note" id="closureResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬৮
+
+Scope Chain
+
+</h2>
+
+<p>
+
+যদি কোনো Variable বর্তমান Scope-এ না পাওয়া যায়, JavaScript ধাপে ধাপে বাইরের Scope-এ খুঁজতে থাকে।
+
+এটিকে <b>Scope Chain</b> বলা হয়।
+
+</p>
+
+<div class="code">
+
+let country="Bangladesh";
+
+function test(){
+
+console.log(country);
+
+}
+
+test();
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৬৯
+
+Mini Project
+
+Recursive Counter
+
+</h2>
+
+<p>
+
+নিচের Button চাপলে ৫ থেকে ১ পর্যন্ত সংখ্যা Recursion ব্যবহার করে দেখাবে।
+
+</p>
+
+<button onclick="recursiveProject()">
+
+Run Project
+
+</button>
+
+<div class="code" id="recursiveResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭০
+
+Quiz
+
+</h2>
+
+<p>
+
+যে Function নিজের ভিতর নিজেকেই Call করে তাকে কী বলা হয়?
+
+</p>
+
+<div class="option" onclick="recursionQuiz(1)">
+
+Recursion
+
+</div>
+
+<div class="option" onclick="recursionQuiz(2)">
+
+Loop Only
+
+</div>
+
+<div class="option" onclick="recursionQuiz(3)">
+
+Switch
+
+</div>
+
+<p id="recursionQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function closureDemo(){
+
+function outer(){
+
+let message="🎉 Closure সফলভাবে কাজ করছে!";
+
+return function(){
+
+return message;
+
+};
+
+}
+
+const result=outer();
+
+document.getElementById("closureResult").innerHTML=result();
+
+}
+
+
+
+function recursiveProject(){
+
+let output=[];
+
+function count(n){
+
+if(n===0){
+
+return;
+
+}
+
+output.push("👉 "+n);
+
+count(n-1);
+
+}
+
+count(5);
+
+document.getElementById("recursiveResult").innerHTML=
+
+output.join("<br>");
+
+}
+
+
+
+function recursionQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("recursionQuizResult").innerHTML=
+
+"✅ সঠিক! যে Function নিজেকেই Call করে তাকে Recursion বলা হয়।";
+
+}else{
+
+document.getElementById("recursionQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 29 ===== -->
+<!-- ========================= -->
+<!-- Part 30 : অধ্যায় ১৭১-১৭৬ -->
+<!-- এই অংশটি Part 29-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৭১ : Web Storage (গভীরভাবে)</h2>
+
+<p>
+
+Browser-এ ছোট ছোট Data সংরক্ষণ করার জন্য <b>Web Storage API</b> ব্যবহার করা হয়।
+
+এটির দুটি অংশ রয়েছে।
+
+</p>
+
+<div class="grid">
+
+<div class="card">
+💾 localStorage
+<br><br>
+Browser বন্ধ হলেও Data থেকে যায়।
+</div>
+
+<div class="card">
+🧠 sessionStorage
+<br><br>
+Browser Tab বন্ধ করলে Data মুছে যায়।
+</div>
+
+</div>
+
+<div class="note">
+
+🎯 মনে রাখার সহজ নিয়ম
+
+localStorage = Permanent (যতক্ষণ না Delete করো)
+
+sessionStorage = Temporary (Tab বন্ধ = Data শেষ)
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭২
+
+sessionStorage
+
+</h2>
+
+<p>
+
+sessionStorage ঠিক localStorage-এর মতোই কাজ করে, তবে এটি শুধুমাত্র বর্তমান Browser Session পর্যন্ত Data রাখে।
+
+</p>
+
+<div class="code">
+
+sessionStorage.setItem("course","JavaScript");
+
+let course=sessionStorage.getItem("course");
+
+console.log(course);
+
+</div>
+
+<button onclick="saveSession()">
+
+Session Save
+
+</button>
+
+<button onclick="loadSession()">
+
+Session Load
+
+</button>
+
+<div class="note" id="sessionResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭৩
+
+JSON + Storage
+
+</h2>
+
+<p>
+
+Object সরাসরি Storage-এ রাখা যায় না।
+
+প্রথমে <b>JSON.stringify()</b> করতে হয়।
+
+আবার পড়ার সময় <b>JSON.parse()</b> করতে হয়।
+
+</p>
+
+<div class="code">
+
+const student={
+
+name:"Ali",
+
+age:20
+
+};
+
+localStorage.setItem(
+
+"student",
+
+JSON.stringify(student)
+
+);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭৪
+
+Mini Project
+
+Theme Saver
+
+</h2>
+
+<p>
+
+Button চাপলে Theme Preference Browser-এ Save হবে।
+
+</p>
+
+<button onclick="saveTheme()">
+
+🌙 Save Dark Theme
+
+</button>
+
+<button onclick="loadTheme()">
+
+📂 Load Theme
+
+</button>
+
+<div class="note" id="themeResult">
+
+Theme Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭৫
+
+Storage পরিষ্কার করা
+
+</h2>
+
+<p>
+
+সংরক্ষিত Data মুছে ফেলার জন্য removeItem() অথবা clear() ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+localStorage.removeItem("student");
+
+localStorage.clear();
+
+</div>
+
+<button onclick="clearStorage()">
+
+সব Storage Delete
+
+</button>
+
+<div class="code" id="clearResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭৬
+
+Quiz
+
+</h2>
+
+<p>
+
+Browser Tab বন্ধ করলে কোন Storage-এর Data মুছে যায়?
+
+</p>
+
+<div class="option" onclick="storageQuiz2(1)">
+
+sessionStorage
+
+</div>
+
+<div class="option" onclick="storageQuiz2(2)">
+
+localStorage
+
+</div>
+
+<div class="option" onclick="storageQuiz2(3)">
+
+Database
+
+</div>
+
+<p id="storageQuiz2Result"></p>
+
+</section>
+
+
+
+<script>
+
+function saveSession(){
+
+sessionStorage.setItem("course","JavaScript Master Course");
+
+document.getElementById("sessionResult").innerHTML=
+
+"✅ Session Storage-এ Data Save হয়েছে।";
+
+}
+
+
+
+function loadSession(){
+
+let course=sessionStorage.getItem("course");
+
+document.getElementById("sessionResult").innerHTML=
+
+"📘 Course : "+course;
+
+}
+
+
+
+function saveTheme(){
+
+localStorage.setItem("theme","dark");
+
+document.getElementById("themeResult").innerHTML=
+
+"🌙 Dark Theme Preference Save হয়েছে।";
+
+}
+
+
+
+function loadTheme(){
+
+let theme=localStorage.getItem("theme");
+
+document.getElementById("themeResult").innerHTML=
+
+"🎨 বর্তমান Theme : "+theme;
+
+}
+
+
+
+function clearStorage(){
+
+localStorage.clear();
+
+sessionStorage.clear();
+
+document.getElementById("clearResult").innerHTML=
+
+"🗑️ LocalStorage এবং SessionStorage সফলভাবে মুছে ফেলা হয়েছে।";
+
+}
+
+
+
+function storageQuiz2(answer){
+
+if(answer===1){
+
+document.getElementById("storageQuiz2Result").innerHTML=
+
+"✅ একদম ঠিক! sessionStorage Tab বন্ধ হলে মুছে যায়।";
+
+}else{
+
+document.getElementById("storageQuiz2Result").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 30 ===== -->
+
+<!-- ========================= -->
+<!-- Part 31 : অধ্যায় ১৭৭-১৮২ -->
+<!-- এই অংশটি Part 30-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৭৭ : Event Bubbling</h2>
+
+<p>
+
+<b>Event Bubbling</b> হলো এমন একটি প্রক্রিয়া যেখানে Event প্রথমে যে Element-এ ঘটে, তারপর ধাপে ধাপে তার Parent Element পর্যন্ত পৌঁছে যায়।
+
+</p>
+
+<div class="note">
+
+🎈 মজার উদাহরণ
+
+একটি পানির বুদবুদ (Bubble) নিচ থেকে উপরে উঠে আসে।
+
+JavaScript-এর Event-ও Child Element থেকে Parent Element-এর দিকে যায়।
+
+</div>
+
+<div class="code">
+
+parent
+
+ └── child
+
+Click Child
+
+↓
+
+Child Event
+
+↓
+
+Parent Event
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭৮
+
+event.target
+
+</h2>
+
+<p>
+
+<b>event.target</b> বলে দেয় User আসলে কোন Element-এ Click করেছে।
+
+</p>
+
+<div class="code">
+
+button.addEventListener("click",function(event){
+
+console.log(event.target);
+
+});
+
+</div>
+
+<button id="targetButton">
+
+🎯 আমাকে Click করো
+
+</button>
+
+<div class="note" id="targetResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৭৯
+
+preventDefault()
+
+</h2>
+
+<p>
+
+কোনো Element-এর Default কাজ বন্ধ করতে <b>preventDefault()</b> ব্যবহার করা হয়।
+
+</p>
+
+<form id="demoForm">
+
+<input
+
+type="text"
+
+placeholder="তোমার নাম">
+
+<br><br>
+
+<button type="submit">
+
+Submit
+
+</button>
+
+</form>
+
+<div class="note" id="formResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮০
+
+stopPropagation()
+
+</h2>
+
+<p>
+
+Event Parent-এর কাছে যেতে না দেওয়ার জন্য <b>stopPropagation()</b> ব্যবহার করা হয়।
+
+</p>
+
+<div class="note">
+
+এটি Event Bubbling বন্ধ করে।
+
+</div>
+
+<div class="code">
+
+event.stopPropagation();
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮১
+
+Mini Project
+
+Click Detector
+
+</h2>
+
+<p>
+
+নিচের Box-এর ভিতরে যেখানে Click করবে, সেটির নাম দেখাবে।
+
+</p>
+
+<div id="clickArea"
+
+style="padding:30px;border:2px dashed #888;border-radius:18px;">
+
+<button id="insideBtn">
+
+Click Me
+
+</button>
+
+</div>
+
+<div class="code" id="clickResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮২
+
+Quiz
+
+</h2>
+
+<p>
+
+Default Action বন্ধ করার Method কোনটি?
+
+</p>
+
+<div class="option" onclick="eventQuiz2(1)">
+
+preventDefault()
+
+</div>
+
+<div class="option" onclick="eventQuiz2(2)">
+
+continue()
+
+</div>
+
+<div class="option" onclick="eventQuiz2(3)">
+
+repeat()
+
+</div>
+
+<p id="eventQuiz2Result"></p>
+
+</section>
+
+
+
+<script>
+
+/* event.target */
+
+document.getElementById("targetButton")
+
+.addEventListener("click",function(event){
+
+document.getElementById("targetResult").innerHTML=
+
+"🎯 Click হয়েছে : <b>"+event.target.tagName+"</b>";
+
+});
+
+
+
+/* preventDefault */
+
+document.getElementById("demoForm")
+
+.addEventListener("submit",function(event){
+
+event.preventDefault();
+
+document.getElementById("formResult").innerHTML=
+
+"✅ Form Submit বন্ধ করা হয়েছে।";
+
+});
+
+
+
+/* Click Detector */
+
+document.getElementById("clickArea")
+
+.addEventListener("click",function(event){
+
+document.getElementById("clickResult").innerHTML=
+
+"🖱️ তুমি Click করেছ : <b>"+event.target.tagName+"</b>";
+
+});
+
+
+
+/* Quiz */
+
+function eventQuiz2(answer){
+
+if(answer===1){
+
+document.getElementById("eventQuiz2Result").innerHTML=
+
+"✅ সঠিক! preventDefault() Default Action বন্ধ করে।";
+
+}else{
+
+document.getElementById("eventQuiz2Result").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 31 ===== -->
+<!-- ========================= -->
+<!-- Part 32 : অধ্যায় ১৮৩-১৮৮ -->
+<!-- এই অংশটি Part 31-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৮৩ : this Keyword</h2>
+
+<p>
+
+<b>this</b> JavaScript-এর সবচেয়ে গুরুত্বপূর্ণ Keyword-গুলোর একটি।
+
+এটি সাধারণত "বর্তমান Object"-কে নির্দেশ করে।
+
+</p>
+
+<div class="note">
+
+🏠 সহজ উদাহরণ
+
+ধরো একটি পরিবারের সবাই "আমি" বলছে।
+
+বাবা যখন "আমি" বলেন, তিনি নিজেকে বোঝান।
+
+মা যখন "আমি" বলেন, তিনি নিজেকে বোঝান।
+
+JavaScript-এ <b>this</b> ঠিক এমনই—যে Object থেকে Call করা হয়, সেটিকেই বোঝায়।
+
+</div>
+
+<div class="code">
+
+const student={
+
+name:"Ali",
+
+show(){
+
+console.log(this.name);
+
+}
+
+};
+
+student.show();
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮৪
+
+Arrow Function ও this
+
+</h2>
+
+<p>
+
+Arrow Function-এর নিজস্ব <b>this</b> থাকে না।
+
+এটি বাইরের Scope-এর <b>this</b> ব্যবহার করে।
+
+</p>
+
+<div class="code">
+
+const obj={
+
+name:"JavaScript",
+
+show:function(){
+
+setTimeout(()=>{
+
+console.log(this.name);
+
+},1000);
+
+}
+
+};
+
+</div>
+
+<div class="note">
+
+⚠️ Interview-তে খুবই জনপ্রিয় প্রশ্ন।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮৫
+
+Optional Chaining (?.)
+
+</h2>
+
+<p>
+
+যদি কোনো Property না থাকে, Error না দিয়ে নিরাপদভাবে <b>undefined</b> Return করে।
+
+</p>
+
+<div class="code">
+
+const user={
+
+name:"Ali"
+
+};
+
+console.log(user.address?.city);
+
+</div>
+
+<button onclick="optionalDemo()">
+
+Run Demo
+
+</button>
+
+<div class="note" id="optionalResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮৬
+
+Nullish Coalescing (??)
+
+</h2>
+
+<p>
+
+যদি Value <b>null</b> অথবা <b>undefined</b> হয়, তাহলে Default Value ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let username=null;
+
+console.log(username ?? "Guest");
+
+</div>
+
+<div class="note">
+
+?? এবং || এক নয়।
+
+|| false, 0, ""-কেও False ধরে।
+
+?? শুধু null এবং undefined পরীক্ষা করে।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮৭
+
+Mini Project
+
+Student Profile
+
+</h2>
+
+<p>
+
+Optional Chaining ব্যবহার করে নিরাপদভাবে তথ্য দেখাও।
+
+</p>
+
+<button onclick="profileDemo()">
+
+Load Profile
+
+</button>
+
+<div class="code" id="profileResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৮৮
+
+Quiz
+
+</h2>
+
+<p>
+
+Optional Chaining-এর Symbol কোনটি?
+
+</p>
+
+<div class="option" onclick="modernQuiz(1)">
+
+?.
+
+</div>
+
+<div class="option" onclick="modernQuiz(2)">
+
+++
+
+</div>
+
+<div class="option" onclick="modernQuiz(3)">
+
+%%
+
+</div>
+
+<p id="modernQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function optionalDemo(){
+
+const student={
+
+name:"Ali",
+
+course:"JavaScript"
+
+};
+
+document.getElementById("optionalResult").innerHTML=
+
+"👤 নাম : "+student.name+
+
+"<br>🏠 City : "+(student.address?.city ?? "তথ্য পাওয়া যায়নি");
+
+}
+
+
+
+function profileDemo(){
+
+const profile={
+
+name:"Rahim",
+
+skills:["HTML","CSS","JavaScript"]
+
+};
+
+document.getElementById("profileResult").innerHTML=
+
+"👨‍🎓 "+profile.name+
+
+"<br>💻 প্রথম Skill : "+profile.skills?.[0]+
+
+"<br>🌍 Country : "+(profile.country ?? "বাংলাদেশ উল্লেখ করা হয়নি");
+
+}
+
+
+
+function modernQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("modernQuizResult").innerHTML=
+
+"✅ সঠিক! Optional Chaining-এর Symbol হলো <b>?.</b>";
+
+}else{
+
+document.getElementById("modernQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 32 ===== -->
+<!-- ========================= -->
+<!-- Part 33 : অধ্যায় ১৮৯-১৯৪ -->
+<!-- এই অংশটি Part 32-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৮৯ : JavaScript Memory</h2>
+
+<p>
+
+JavaScript Program চলার সময় Data সাময়িকভাবে <b>Memory (RAM)</b>-এ সংরক্ষণ করে।
+
+Program শেষ হলে বেশিরভাগ Data মুছে যায়।
+
+</p>
+
+<div class="note">
+
+🧠 সহজ উদাহরণ
+
+তুমি পড়ার টেবিলে বই খুলে পড়ছো।
+
+টেবিল = Memory (RAM)
+
+বইয়ের আলমারি = Hard Disk
+
+পড়া শেষ হলে বই আবার আলমারিতে রেখে দাও।
+
+</div>
+
+<div class="code">
+
+let name="Ali";
+
+let age=20;
+
+console.log(name,age);
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯০
+
+Stack Memory
+
+</h2>
+
+<p>
+
+Primitive Data (Number, String, Boolean ইত্যাদি) সাধারণত Stack Memory-তে সংরক্ষণ হয়।
+
+Stack খুব দ্রুত কাজ করে।
+
+</p>
+
+<div class="code">
+
+let a=10;
+
+let b=a;
+
+b=20;
+
+console.log(a); //10
+
+console.log(b); //20
+
+</div>
+
+<div class="note">
+
+b পরিবর্তন করলেও a পরিবর্তন হয় না।
+
+কারণ দুটো আলাদা Copy।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯১
+
+Heap Memory
+
+</h2>
+
+<p>
+
+Object এবং Array সাধারণত Heap Memory-তে সংরক্ষণ হয়।
+
+এখানে Reference ব্যবহার করা হয়।
+
+</p>
+
+<div class="code">
+
+let user1={name:"Ali"};
+
+let user2=user1;
+
+user2.name="Rahim";
+
+console.log(user1.name);
+
+</div>
+
+<div class="note">
+
+⚠️ Output হবে Rahim
+
+কারণ দুটো একই Object-কে নির্দেশ করছে।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯২
+
+Garbage Collection
+
+</h2>
+
+<p>
+
+JavaScript-এর Engine অপ্রয়োজনীয় Memory নিজে থেকেই পরিষ্কার করে।
+
+এটিকে <b>Garbage Collection</b> বলা হয়।
+
+</p>
+
+<div class="note">
+
+🗑️ যেমন তুমি রুম পরিষ্কার করে অপ্রয়োজনীয় জিনিস ফেলে দাও,
+
+JavaScript-ও তেমনি অব্যবহৃত Memory মুছে দেয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯৩
+
+Mini Project
+
+Memory Example
+
+</h2>
+
+<p>
+
+Primitive এবং Object-এর পার্থক্য দেখো।
+
+</p>
+
+<button onclick="memoryDemo()">
+
+Run Demo
+
+</button>
+
+<div class="code" id="memoryResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯৪
+
+Quiz
+
+</h2>
+
+<p>
+
+Object সাধারণত কোন Memory-তে সংরক্ষণ হয়?
+
+</p>
+
+<div class="option" onclick="memoryQuiz(1)">
+
+Heap
+
+</div>
+
+<div class="option" onclick="memoryQuiz(2)">
+
+Stack
+
+</div>
+
+<div class="option" onclick="memoryQuiz(3)">
+
+Cache
+
+</div>
+
+<p id="memoryQuizResult"></p>
+
+</section>
+
+
+
+<script>
+
+function memoryDemo(){
+
+let x=10;
+
+let y=x;
+
+y=99;
+
+let obj1={name:"Ali"};
+
+let obj2=obj1;
+
+obj2.name="Rahim";
+
+document.getElementById("memoryResult").innerHTML=
+
+"📦 Primitive উদাহরণ<br>"+
+
+"x = "+x+
+
+"<br>y = "+y+
+
+"<hr>"+
+
+"📦 Object উদাহরণ<br>"+
+
+"obj1.name = "+obj1.name+
+
+"<br>obj2.name = "+obj2.name+
+
+"<br><br>💡 Primitive Copy হয়, কিন্তু Object Reference Copy হয়।";
+
+}
+
+
+
+function memoryQuiz(answer){
+
+if(answer===1){
+
+document.getElementById("memoryQuizResult").innerHTML=
+
+"✅ সঠিক! Object সাধারণত Heap Memory-তে সংরক্ষণ হয়।";
+
+}else{
+
+document.getElementById("memoryQuizResult").innerHTML=
+
+"❌ ভুল উত্তর। আবার চেষ্টা করো।";
+
+}
+
+}
+
+</script>
+
+<!-- ===== End of Part 33 ===== -->
+<!-- ========================= -->
+<!-- Part 34 : অধ্যায় ১৯৫-২০০ -->
+<!-- এই অংশটি Part 33-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ১৯৫ : Execution Context</h2>
+
+<p>
+
+JavaScript কোড চালানোর জন্য একটি পরিবেশ তৈরি করে, যাকে <b>Execution Context</b> বলা হয়।
+
+</p>
+
+<div class="note">
+
+🧠 সহজ উদাহরণ
+
+তুমি যখন রান্না করো, তখন একটি রান্নাঘর দরকার।
+
+Execution Context হলো সেই রান্নাঘর যেখানে JavaScript কোড রান হয়।
+
+</div>
+
+<div class="code">
+
+let a=10;
+
+function test(){
+
+let b=20;
+
+console.log(a+b);
+
+}
+
+test();
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯৬
+
+Hoisting (গভীরভাবে)
+
+</h2>
+
+<p>
+
+Hoisting মানে হলো Variable এবং Function Declaration-কে Code চালানোর আগে Memory-তে তুলে নেওয়া।
+
+</p>
+
+<div class="code">
+
+console.log(x);
+
+var x=10;
+
+</div>
+
+<div class="note">
+
+⚠️ Output হবে undefined, Error নয়।
+
+কারণ var hoist হয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯৭
+
+Event Loop
+
+</h2>
+
+<p>
+
+Event Loop JavaScript-এর সবচেয়ে গুরুত্বপূর্ণ Concept।
+
+এটি Decide করে কোন Code কখন Execute হবে।
+
+</p>
+
+<div class="note">
+
+🧩 সহজ উদাহরণ
+
+JavaScript একসাথে অনেক কাজ না করে,
+
+একটি Queue-এ কাজ রেখে একে একে সম্পন্ন করে।
+
+</div>
+
+<div class="code">
+
+console.log("A");
+
+setTimeout(()=>{
+
+console.log("B");
+
+},0);
+
+console.log("C");
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯৮
+
+Callback Queue
+
+</h2>
+
+<p>
+
+setTimeout, setInterval ইত্যাদি Task Callback Queue-তে যায়।
+
+</p>
+
+<div class="note">
+
+⏳ Event Loop আগে Main Stack খালি করে তারপর Queue থেকে কাজ নেয়।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ১৯৯
+
+Microtask Queue
+
+</h2>
+
+<p>
+
+Promise-এর কাজগুলো Microtask Queue-তে যায়।
+
+এটি Callback Queue-এর আগে execute হয়।
+
+</p>
+
+<div class="code">
+
+Promise.resolve().then(()=>{
+
+console.log("Promise");
+
+});
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২০০
+
+Final Challenge
+
+Engine Simulation
+
+</h2>
+
+<p>
+
+JavaScript Engine কীভাবে কাজ করে তা simulate করো।
+
+</p>
+
+<button onclick="engineDemo()">
+
+Run Engine Demo
+
+</button>
+
+<div class="code" id="engineResult">
+
+Waiting...
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function engineDemo(){
+
+let output=[];
+
+output.push("1️⃣ console.log('A')");
+
+output.push("2️⃣ setTimeout → Callback Queue");
+
+output.push("3️⃣ Promise → Microtask Queue");
+
+output.push("4️⃣ Event Loop Execution Order:");
+
+output.push("👉 A");
+
+output.push("👉 Promise (Microtask)");
+
+output.push("👉 C");
+
+output.push("👉 B (setTimeout)");
+
+document.getElementById("engineResult").innerHTML=
+
+output.join("<br>");
+
+}
+
+</script>
+
+<!-- ===== End of Part 34 ===== -->
+
+<!-- ========================= -->
+<!-- Part 35 : Final Wrap (২০১-২০৬) -->
+<!-- এই অংশটি Part 34-এর নিচে যোগ করুন -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>অধ্যায় ২০১ : JavaScript Roadmap</h2>
+
+<p>
+
+এখন তুমি JavaScript-এর A-Z ধারণা পেয়ে গেছো।
+
+এখন আসল কাজ হলো Practice + Project বানানো।
+
+</p>
+
+<div class="note">
+
+🚀 Next Step Plan:
+
+✔️ DOM Project বানাও
+
+✔️ API Project বানাও
+
+✔️ Mini Game বানাও
+
+✔️ Portfolio Website বানাও
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২০২
+
+Interview Preparation
+
+</h2>
+
+<p>
+
+Job Interview-এ সাধারণত এই প্রশ্নগুলো আসে:
+
+</p>
+
+<div class="grid">
+
+<div class="card">Hoisting কী?</div>
+
+<div class="card">Closure কী?</div>
+
+<div class="card">Event Loop কী?</div>
+
+<div class="card">Promise কী?</div>
+
+<div class="card">this কী?</div>
+
+<div class="card">DOM কী?</div>
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২০৩
+
+Common Mistakes
+
+</h2>
+
+<p>
+
+Beginner-রা সাধারণত এই ভুলগুলো করে:
+
+</p>
+
+<div class="note">
+
+❌ console ভুলে যাওয়া
+
+❌ scope না বোঝা
+
+❌ async/await confuse হওয়া
+
+❌ DOM ভুল selection
+
+❌ practice না করা
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২০৪
+
+Final Mini Project
+
+To-Do App
+
+</h2>
+
+<p>
+
+একটি Simple To-Do App বানানোর ধারণা:
+
+</p>
+
+<div class="code">
+
+1. Input নাও
+
+2. List তৈরি করো
+
+3. Delete Button দাও
+
+4. LocalStorage ব্যবহার করো
+
+</div>
+
+<button onclick="finalProject()">
+
+Run Demo Idea
+
+</button>
+
+<div class="note" id="finalResult">
+
+Ready...
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২০৫
+
+Motivation
+
+</h2>
+
+<p>
+
+Programming শেখা কঠিন না, কিন্তু ধারাবাহিকতা দরকার।
+
+</p>
+
+<div class="note">
+
+🔥 Remember:
+
+“Code না লিখলে শেখা হয় না।”
+
+প্রতিদিন 30 মিনিট Practice করো।
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>
+
+অধ্যায় ২০৬
+
+THE END 🎉
+
+</h2>
+
+<p>
+
+তুমি এখন JavaScript A-Z Course শেষ করেছো।
+
+এখন তুমি নিজের Project বানাতে পারো।
+
+</p>
+
+<div class="note">
+
+🎯 Next Goal:
+
+✔️ React
+
+✔️ Node.js
+
+✔️ Full Stack Developer
+
+</div>
+
+</section>
+
+
+
+<script>
+
+function finalProject(){
+
+document.getElementById("finalResult").innerHTML=
+
+"📝 Idea:<br>"+
+
+"- Input Field<br>"+
+
+"- Add Task Button<br>"+
+
+"- Delete Task<br>"+
+
+"- Save in LocalStorage<br><br>"+
+
+"🚀 এখন তুমি এটা নিজে বানাতে পারো!";
+
+}
+
+</script>
+
+<!-- ===== End of Part 35 ===== -->
+
+<!-- ========================= -->
+<!-- Part 36 : Bonus Upgrade Pack -->
+<!-- ========================= -->
+
+<section class="chapter">
+
+<h2>🎁 Bonus : JavaScript Cheat Sheet</h2>
+
+<p>
+এই অংশে পুরো কোর্সের সবচেয়ে গুরুত্বপূর্ণ জিনিসগুলো একসাথে দেওয়া হলো।
+</p>
+
+<div class="grid">
+
+<div class="card">DOM → document.querySelector()</div>
+<div class="card">Event → addEventListener()</div>
+<div class="card">Loop → for / forEach</div>
+<div class="card">Async → async/await</div>
+<div class="card">API → fetch()</div>
+<div class="card">Storage → localStorage</div>
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>🎯 Most Important Concepts</h2>
+
+<div class="note">
+
+✔️ Variable (let, const)  
+✔️ Function  
+✔️ Array & Object  
+✔️ DOM Manipulation  
+✔️ Events  
+✔️ Async JS (Promise, fetch)  
+✔️ ES6 Features  
+✔️ Error Handling  
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>🚀 Practice Challenge Pack</h2>
+
+<p>এগুলো বানাতে পারলে তুমি Junior Developer ready:</p>
+
+<div class="note">
+
+🧠 To-Do App  
+🧠 Weather App  
+🧠 Quiz App  
+🧠 Calculator  
+🧠 Notes App  
+🧠 Random Joke App  
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>💡 Pro Tips</h2>
+
+<div class="note">
+
+🔥 Console use করা অভ্যাস করো  
+🔥 ছোট ছোট project বানাও  
+🔥 copy না করে নিজে লিখো  
+🔥 error দেখে ভয় পেও না  
+🔥 daily code practice করো  
+
+</div>
+
+</section>
+
+
+
+<section class="chapter">
+
+<h2>🏁 Final Words</h2>
+
+<p>
+
+এটা শুধু শুরু।  
+Real Developer হতে হলে Project বানাতে হবে।
+
+</p>
+
+<div class="note">
+
+💪 তুমি এখন JavaScript বুঝতে পারো  
+🔥 এখন সময় বাস্তব Project বানানোর  
+
+</div>
+
+</section>
+
+
+
+<script>
+
+console.log("🎉 JavaScript Course Completed!");
+
+alert("Congrats! তুমি JavaScript A-Z শেষ করেছো 🚀");
+
+</script>
+
+<!-- ===== End of Part 36 ===== -->
+<!-- ========================= -->
+<!-- FINAL UPGRADE : INDEX WRAPPER UI -->
+<!-- পুরো প্রজেক্টকে App-like বানানোর জন্য -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>JavaScript A-Z Bangla Master Course</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f5f6fa;
+}
+
+header{
+position:sticky;
+top:0;
+background:white;
+padding:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+text-align:center;
+font-size:20px;
+font-weight:bold;
+}
+
+nav{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+padding:10px;
+background:#fff;
+}
+
+nav button{
+padding:8px 12px;
+border:none;
+border-radius:10px;
+background:#007aff;
+color:white;
+cursor:pointer;
+}
+
+section.chapter{
+margin:20px;
+padding:20px;
+background:white;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.code{
+background:#111;
+color:#0f0;
+padding:10px;
+border-radius:10px;
+overflow:auto;
+}
+
+.note{
+background:#f1f1f1;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🚀 JavaScript A-Z Bangla Master App
+</header>
+
+<nav>
+<button onclick="scrollToChapter('c1')">Intro</button>
+<button onclick="scrollToChapter('c2')">DOM</button>
+<button onclick="scrollToChapter('c3')">Async</button>
+<button onclick="scrollToChapter('c4')">API</button>
+<button onclick="scrollToChapter('c5')">Final</button>
+</nav>
+
+<section id="c1" class="chapter">
+<h2>Welcome</h2>
+<p>এটি তোমার JavaScript Learning App UI Version 🚀</p>
+</section>
+
+<section id="c2" class="chapter">
+<h2>DOM Section</h2>
+<div class="code">document.querySelector()</div>
+</section>
+
+<section id="c3" class="chapter">
+<h2>Async Section</h2>
+<div class="code">Promise / async await</div>
+</section>
+
+<section id="c4" class="chapter">
+<h2>API Section</h2>
+<div class="code">fetch()</div>
+</section>
+
+<section id="c5" class="chapter">
+<h2>Final</h2>
+<div class="note">তুমি এখন Ready Developer 🚀</div>
+</section>
+
+<script>
+
+function scrollToChapter(id){
+document.getElementById(id).scrollIntoView({
+behavior:"smooth"
+});
+}
+
+console.log("App Ready 🚀");
+
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>JS Learning App Pro</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f2f2f7;
+display:flex;
+}
+
+/* SIDEBAR */
+#sidebar{
+width:250px;
+background:white;
+height:100vh;
+box-shadow:5px 0 20px rgba(0,0,0,0.1);
+padding:10px;
+overflow:auto;
+}
+
+#sidebar h2{
+text-align:center;
+}
+
+.chapter-btn{
+display:block;
+width:100%;
+padding:10px;
+margin:5px 0;
+border:none;
+background:#007aff;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* MAIN AREA */
+#main{
+flex:1;
+padding:20px;
+}
+
+header{
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-bottom:15px;
+font-weight:bold;
+text-align:center;
+}
+
+/* SEARCH */
+input{
+width:100%;
+padding:10px;
+border-radius:10px;
+border:1px solid #ccc;
+margin-bottom:15px;
+}
+
+/* CARD */
+.card{
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-bottom:10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+<h2>📘 Chapters</h2>
+
+<button class="chapter-btn" onclick="loadChapter('intro')">Intro</button>
+<button class="chapter-btn" onclick="loadChapter('var')">Variables</button>
+<button class="chapter-btn" onclick="loadChapter('func')">Functions</button>
+<button class="chapter-btn" onclick="loadChapter('dom')">DOM</button>
+<button class="chapter-btn" onclick="loadChapter('api')">API</button>
+</div>
+
+<!-- MAIN -->
+<div id="main">
+
+<header>
+🚀 JavaScript Learning App Pro
+</header>
+
+<input id="searchBox" placeholder="Search chapter..." onkeyup="searchChapter()">
+
+<div id="content" class="card">
+Welcome! Chapter select করো 👈
+</div>
+
+</div>
+
+<script>
+
+let chapters = {
+intro: "JavaScript হলো একটি programming language যা website কে interactive করে।",
+var: "Variables হলো data store করার container (let, const, var).",
+func: "Functions হলো reusable code block যা বারবার ব্যবহার করা যায়।",
+dom: "DOM দিয়ে HTML elements control করা যায়।",
+api: "API দিয়ে server থেকে data আনা যায় (fetch)."
+};
+
+/* LOAD CHAPTER */
+function loadChapter(key){
+document.getElementById("content").innerHTML =
+"📘 " + key.toUpperCase() + "<br><br>" + chapters[key];
+}
+
+/* SEARCH SYSTEM */
+function searchChapter(){
+let text = document.getElementById("searchBox").value.toLowerCase();
+let output = "";
+
+for(let key in chapters){
+if(key.includes(text) || chapters[key].toLowerCase().includes(text)){
+output += "<div class='card' onclick=\"loadChapter('" + key + "')\">"
++ "📘 " + key.toUpperCase()
++ "<br>" + chapters[key]
++ "</div>";
+}
+}
+
+document.getElementById("content").innerHTML =
+output || "No chapter found ❌";
+}
+
+</script>
+
+</body>
+</html>
+
+<script>
+
+let progress = JSON.parse(localStorage.getItem("progress")) || {};
+
+/* UPDATE PROGRESS */
+function saveProgress(key){
+progress[key] = true;
+localStorage.setItem("progress", JSON.stringify(progress));
+updateProgressUI();
+}
+
+/* SHOW PROGRESS */
+function updateProgressUI(){
+let done = Object.keys(progress).length;
+
+let total = Object.keys(chapters).length;
+
+document.getElementById("progress").innerHTML =
+"📊 Progress: " + done + " / " + total;
+}
+
+window.onload = function(){
+updateProgressUI();
+};
+
+</script>
+
